@@ -1,16 +1,15 @@
 {
  "0mykull/nvim-fountain": {
-  "ref": "ca840a4a4bd0",
-  "blurb": "Adds Fountain screenplay syntax highlighting, scene navigation, formatting, statistics, and export to PDF, HTML, or Final Draft.",
+  "ref": "32f29e6d7640",
+  "blurb": "Adds Fountain screenplay format syntax highlighting, scene navigation, screenwriting keymaps, screenplay statistics and PDF export to Neovim.",
   "category": "Syntax",
   "keywords": [
    "fountain",
    "screenplay",
    "screenwriting",
    "syntax highlighting",
-   "filetype",
-   "screenplay format",
-   "script writing"
+   "script writing",
+   "filetype"
   ],
   "superseded_by": null
  },
@@ -114,6 +113,21 @@
   ],
   "superseded_by": null
  },
+ "0xdeadf1sh/AssemblyForNeovim": {
+  "ref": "404becb88d0e",
+  "blurb": "Show the compiled assembly for the C, C++, or Rust function or selection under the cursor in a floating window.",
+  "category": "Debugging",
+  "keywords": [
+   "assembly",
+   "disassembly",
+   "compiler explorer",
+   "godbolt",
+   "cpp",
+   "rust",
+   "floating window"
+  ],
+  "superseded_by": null
+ },
  "0xferrous/ansi.nvim": {
   "ref": "195b64c3da1c",
   "blurb": "Renders ANSI color escape codes in buffers as actual foreground and background colors using concealment, with commands and Lua API to enable or disable it per buffer.",
@@ -209,18 +223,18 @@
   "superseded_by": null
  },
  "2giosangmitom/sqmeow.nvim": {
-  "ref": "v3.1.0",
-  "blurb": "Browse databases, run SQL and NoSQL queries, and view or edit results inside Neovim.",
+  "ref": "v3.4.0",
+  "blurb": "Browse database connections, run SQL and NoSQL queries, and view or edit results in a grid inside Neovim.",
   "category": "Database",
   "keywords": [
    "database",
    "sql",
-   "nosql",
+   "database client",
    "sql client",
    "query",
    "postgres",
-   "mysql",
-   "sqlite"
+   "sqlite",
+   "nosql"
   ],
   "superseded_by": null
  },
@@ -681,33 +695,33 @@
   "superseded_by": null
  },
  "abhinandh-s/age.nvim": {
-  "ref": "dd35be9593d7",
-  "blurb": "Encrypts and decrypts text files in Neovim using age, with commands to generate keys, encrypt the current file, and decrypt it in place.",
+  "ref": "286f602c4fef",
+  "blurb": "Encrypt and decrypt text files inside Neovim using age, with commands to generate keys and load secrets from encrypted files.",
   "category": "Utility",
   "keywords": [
    "encryption",
    "decryption",
    "age",
    "secrets",
-   "secret management",
    "password",
-   "api keys"
+   "security",
+   "gpg"
   ],
   "superseded_by": null
  },
  "abhishekkundu25/turtle-lsp": {
-  "ref": "v0.13.0",
-  "blurb": "Provides RDF and SPARQL language server features like diagnostics, completion, hover, navigation, rename, and formatting in Neovim and other editors.",
+  "ref": "v0.24.0",
+  "blurb": "Language server for RDF and semantic web files (Turtle, TriG, N-Triples, N-Quads, JSON-LD, RDF/XML, OWL, SPARQL) offering diagnostics, SHACL validation, completion, rename, formatting and reasoning.",
   "category": "LSP",
   "keywords": [
    "rdf",
    "turtle",
    "sparql",
-   "language server",
-   "lsp",
    "semantic web",
+   "ontology",
    "shacl",
-   "knowledge graph"
+   "language server",
+   "linked data"
   ],
   "superseded_by": null
  },
@@ -849,17 +863,17 @@
   "superseded_by": null
  },
  "AdeAttwood/ivy.nvim": {
-  "ref": "05981db0109f",
-  "blurb": "Provides a generic minibuffer completion and selection interface with pluggable backends for files, buffers, and custom sources.",
+  "ref": "c7cc742e5d9f",
+  "blurb": "Provides a generic completion and selection interface with pluggable backends for files, buffers, and other candidate sources.",
   "category": "Completion",
   "keywords": [
    "completion",
    "autocompletion",
-   "minibuffer",
    "fuzzy finder",
    "picker",
-   "selector",
-   "ivy"
+   "ivy",
+   "backends",
+   "minibuffer"
   ],
   "superseded_by": null
  },
@@ -1198,16 +1212,17 @@
   "superseded_by": null
  },
  "ahloiscreamo/Illit": {
-  "ref": "074f186d983a",
-  "blurb": "Personal Artix Linux dotfiles for i3wm with the Rosé Pine color scheme applied across terminal and desktop applications.",
+  "ref": "a2c4d98526df",
+  "blurb": "Personal Linux dotfiles for an i3wm desktop with the Rosé Pine color scheme across terminal and GUI applications.",
   "category": "Pre-made Configuration",
   "keywords": [
    "dotfiles",
    "i3wm",
    "rose pine",
+   "colorscheme",
+   "ricing",
    "artix linux",
-   "rice",
-   "config"
+   "unixporn"
   ],
   "superseded_by": null
  },
@@ -1334,17 +1349,18 @@
   "superseded_by": null
  },
  "air-plus/oh-my-termux": {
-  "ref": "f1c07e02893f",
-  "blurb": "Sets up a complete Termux development environment on Android with Zsh, Neovim, Git, Zellij, and other terminal tools configured out of the box.",
+  "ref": "21dd45c96754",
+  "blurb": "Sets up a Termux environment with Zsh, Neovim, Git, and Zellij preconfigured for mobile coding.",
   "category": "Pre-made Configuration",
   "keywords": [
    "termux",
    "dotfiles",
    "neovim config",
+   "lazyvim",
    "zsh",
+   "zellij",
    "android",
-   "premade configuration",
-   "lazyvim"
+   "setup"
   ],
   "superseded_by": null
  },
@@ -1421,6 +1437,22 @@
    "workspace"
   ],
   "superseded_by": "akiyosi/zonvie"
+ },
+ "Akzestia/rexui": {
+  "ref": "v1.0.1-1973",
+  "blurb": "Provides an editor integration, syntax highlighting trust, and language support for the Rex UI configuration language inside Neovim.",
+  "category": "Syntax",
+  "keywords": [
+   "rexui",
+   "rex",
+   "ui library",
+   "syntax highlighting",
+   "treesitter",
+   "language server",
+   "configuration language",
+   "terminal ui"
+  ],
+  "superseded_by": null
  },
  "al-kot/typst-preview.nvim": {
   "ref": "590280974326",
@@ -1531,33 +1563,33 @@
   "superseded_by": null
  },
  "AlexandrosAlexiou/intellij-server.nvim": {
-  "ref": "v1.0.0",
-  "blurb": "Runs JetBrains IntelliJ's language server in Neovim to give Java and Kotlin files IntelliJ completion, diagnostics, navigation, refactoring and formatting.",
+  "ref": "v2.1.0",
+  "blurb": "Runs the JetBrains IntelliJ language server in Neovim to give Java and Kotlin files IntelliJ's completion, diagnostics, navigation, refactoring and formatting through the built-in LSP client.",
   "category": "LSP",
   "keywords": [
+   "intellij",
+   "jetbrains",
    "java",
    "kotlin",
-   "intellij",
-   "language server",
    "lsp",
+   "language server",
    "completion",
-   "autocompletion",
-   "debugging"
+   "autocompletion"
   ],
   "superseded_by": null
  },
  "AlexandrosAlexiou/kotlin.nvim": {
-  "ref": "v2.4.0",
-  "blurb": "Runs JetBrains' official Kotlin language server in Neovim with IntelliJ completions, intentions, refactorings, inlay hints, and run/debug support.",
+  "ref": "v2.6.0",
+  "blurb": "Runs JetBrains' kotlin-lsp in Neovim and adds the client-side pieces it expects, such as inlay hints, intentions, refactorings, completion and debugging.",
   "category": "Language",
   "keywords": [
    "kotlin",
    "lsp",
    "language server",
-   "intellij",
-   "jetbrains",
-   "debugging",
    "inlay hints",
+   "intellij",
+   "refactoring",
+   "debugging",
    "completion"
   ],
   "superseded_by": null
@@ -1698,6 +1730,22 @@
   ],
   "superseded_by": null
  },
+ "alibi85/blade-runner.nvim": {
+  "ref": "v0.1.0",
+  "blurb": "Provides a neon-noir dark colorscheme for Neovim, Vim 9, and MacVim, with matching themes for Ghostty and macOS Terminal.app.",
+  "category": "Colorscheme",
+  "keywords": [
+   "colorscheme",
+   "color scheme",
+   "theme",
+   "dark theme",
+   "neon",
+   "blade runner",
+   "ghostty",
+   "macvim"
+  ],
+  "superseded_by": null
+ },
  "aliqyan-21/runTA.nvim": {
   "ref": "b315c45c2bb6",
   "blurb": "Runs the current file's code in a configurable floating, split, tab, or pane terminal window and shows the output.",
@@ -1758,25 +1806,24 @@
   "superseded_by": null
  },
  "Allaman/emoji.nvim": {
-  "ref": "v6.2.0",
-  "blurb": "Search for and insert emojis or kaomojis into the current buffer, with optional telescope, fzf-lua, and completion integrations.",
+  "ref": "v7.1.0",
+  "blurb": "Search for and insert emojis and kaomojis into the current buffer, with optional completion and picker integrations.",
   "category": "Editing Support",
   "keywords": [
    "emoji",
    "kaomoji",
-   "insert",
-   "completion",
+   "insert emoji",
    "autocompletion",
    "telescope",
-   "fuzzy finder",
-   "unicode"
+   "picker",
+   "search"
   ],
   "superseded_by": null
  },
  "Allaman/kustomize.nvim": {
-  "ref": "v6.1.3",
-  "blurb": "Runs Kustomize commands from Neovim, including building manifests, listing and printing resources, validating, and checking API deprecations.",
-  "category": "Utility",
+  "ref": "v6.2.0",
+  "blurb": "Runs Kustomize build, resource listing, manifest validation, and API deprecation checks from within Neovim YAML buffers.",
+  "category": "External Resource",
   "keywords": [
    "kustomize",
    "kubernetes",
@@ -1805,17 +1852,17 @@
   "superseded_by": null
  },
  "Allaman/tf.nvim": {
-  "ref": "v1.0.1",
-  "blurb": "Provides Terraform workflow tools in Neovim: opens provider docs for the block under the cursor, browses and deletes state resources, and runs terraform validate.",
+  "ref": "v1.1.0",
+  "blurb": "Provides quick access to Terraform provider documentation, an interactive state browser to view and delete resources, and a command to run terraform validate.",
   "category": "Programming Languages Support",
   "keywords": [
    "terraform",
-   "infrastructure as code",
    "iac",
-   "provider documentation",
+   "infrastructure as code",
+   "documentation",
    "state management",
    "hcl",
-   "devops"
+   "terraform registry"
   ],
   "superseded_by": null
  },
@@ -2301,6 +2348,22 @@
   ],
   "superseded_by": null
  },
+ "anomalogist/vim-nvim-mastery": {
+  "ref": "cc0a30f90f14",
+  "blurb": "Teaches Vim and Neovim from beginner to advanced in Persian, covering motions, editing, configuration, plugins, LSP, and workflows.",
+  "category": "Pre-made Configuration",
+  "keywords": [
+   "vim",
+   "neovim",
+   "tutorial",
+   "persian",
+   "farsi",
+   "learning",
+   "cheatsheet",
+   "course"
+  ],
+  "superseded_by": null
+ },
  "anthony-halim/bible-verse.nvim": {
   "ref": "0de082842146",
   "blurb": "Queries Bible verses by reference and displays them in a popup or inserts them below the cursor in the current buffer.",
@@ -2515,18 +2578,17 @@
   "superseded_by": null
  },
  "Apeiros-46B/qalc.nvim": {
-  "ref": "c07c03fbb597",
-  "blurb": "Turns Neovim buffers into reactive spreadsheet-like calculators, showing live results as virtual text with unit conversion and symbolic math via libqalculate.",
+  "ref": "d882b8f8f44c",
+  "blurb": "Evaluates spreadsheet-like calculations in Neovim buffers, showing results as virtual text that updates when dependent values change.",
   "category": "Utility",
   "keywords": [
    "calculator",
-   "qalculate",
-   "spreadsheet",
    "math",
+   "spreadsheet",
    "unit conversion",
-   "virtual text",
-   "reactive",
-   "autocompletion"
+   "qalculate",
+   "reactive calculations",
+   "symbolic math"
   ],
   "superseded_by": null
  },
@@ -3141,63 +3203,62 @@
   "superseded_by": null
  },
  "AstroNvim/astrocore": {
-  "ref": "v3.1.2",
-  "blurb": "Provides the core Lua API for AstroNvim, configuring key mappings, autocommands, user commands, buffer tabs, project roots, and sessions.",
+  "ref": "v4.0.0",
+  "blurb": "Provides the core Lua API for AstroNvim, offering a unified interface to configure autocommands, user commands, key mappings, buffer management, root detection, and session handling.",
   "category": "Pre-made Configuration",
   "keywords": [
    "astronvim",
    "configuration",
-   "distro",
-   "key mappings",
-   "autocommands",
-   "user commands",
-   "buffer tabs",
-   "session management"
+   "core",
+   "utility",
+   "keymaps",
+   "buffer management",
+   "session"
   ],
   "superseded_by": null
  },
  "AstroNvim/astrolsp": {
-  "ref": "v4.1.0",
-  "blurb": "Provides a Lua API for configuring language servers in Neovim, including keymaps, capabilities, format on save, and feature toggles.",
+  "ref": "v5.0.1",
+  "blurb": "Provides a configuration layer for setting up and managing Neovim's built-in LSP clients, with keymaps, per-server settings, format on save, and toggles for LSP features.",
   "category": "LSP",
   "keywords": [
    "lsp",
    "language server",
    "lspconfig",
-   "autocompletion",
+   "language server protocol",
    "format on save",
    "inlay hints",
-   "astronvim"
+   "code lens",
+   "diagnostics"
   ],
   "superseded_by": null
  },
  "AstroNvim/astrotheme": {
-  "ref": "v4.14.0",
-  "blurb": "Provides the AstroDark, AstroLight, and AstroMars color schemes for Neovim, with configurable palettes, highlight overrides, and support for popular plugins.",
+  "ref": "v5.0.0",
+  "blurb": "Provides a set of Neovim colorschemes (AstroDark, AstroLight, AstroMars) with configurable palettes, highlight overrides, and plugin integrations.",
   "category": "Colorscheme",
   "keywords": [
    "colorscheme",
    "theme",
    "astrodark",
-   "dark theme",
-   "light theme",
-   "syntax highlighting",
-   "astronvim"
+   "astrolight",
+   "astromars",
+   "color palette",
+   "syntax highlighting"
   ],
   "superseded_by": null
  },
  "AstroNvim/astroui": {
-  "ref": "v4.0.2",
-  "blurb": "Provides a configuration API for AstroNvim's user interface, including icons, colorscheme highlight overrides, folding, and statusline components.",
+  "ref": "v5.0.0",
+  "blurb": "Provides a configuration engine for AstroNvim's colorschemes, icons, highlight overrides, folding, and statusline components.",
   "category": "UI",
   "keywords": [
-   "ui",
    "astronvim",
+   "ui",
+   "colorscheme",
    "statusline",
    "icons",
-   "colorscheme",
    "highlights",
-   "winbar",
    "configuration"
   ],
   "superseded_by": null
@@ -3338,17 +3399,17 @@
   "superseded_by": null
  },
  "ATTron/bebop.nvim": {
-  "ref": "997b2d40a728",
-  "blurb": "A Neovim colorscheme inspired by the visual style of Cowboy Bebop, offering default, spike, and faye presets with configurable transparency and terminal colors.",
+  "ref": "d28ea34bf106",
+  "blurb": "Provides a Cowboy Bebop-inspired colorscheme for Neovim with default, Spike, and Faye presets, configurable transparency, terminal colors, and an accessible color palette for custom highlights.",
   "category": "Colorscheme",
   "keywords": [
    "colorscheme",
    "theme",
-   "color scheme",
+   "color palette",
    "cowboy bebop",
-   "neovim colorscheme",
-   "dark theme",
-   "syntax highlighting"
+   "presets",
+   "transparent background",
+   "terminal colors"
   ],
   "superseded_by": null
  },
@@ -3606,17 +3667,17 @@
   "superseded_by": null
  },
  "aymericbeaumet/vim-symlink": {
-  "ref": "53b0389e9286",
-  "blurb": "Resolves symlinks when opening files in Vim or Neovim, so edits and diffs apply to the real target file.",
-  "category": "Utility",
+  "ref": "v1.0.0",
+  "blurb": "Makes Vim and Neovim open a symlink as its resolved target path, so plugins like fugitive find the real file's Git repository.",
+  "category": "Editing Support",
   "keywords": [
    "symlink",
-   "symlink resolution",
-   "realpath",
+   "symbolic link",
+   "resolve symlink",
    "fugitive",
-   "vimdiff",
-   "file editing",
-   "path"
+   "dotfiles",
+   "vim",
+   "neovim"
   ],
   "superseded_by": null
  },
@@ -3878,18 +3939,17 @@
   "superseded_by": null
  },
  "barrientosvctor/abyss.nvim": {
-  "ref": "v2.6.0",
-  "blurb": "A dark Neovim and Vim colorscheme ported from the Abyss theme in Visual Studio Code, with an additional cool-toned variant.",
+  "ref": "v3.0.0",
+  "blurb": "A dark Neovim and Vim colorscheme ported from the Abyss theme in Visual Studio Code, with two palettes and configurable styling options.",
   "category": "Colorscheme",
   "keywords": [
    "colorscheme",
    "theme",
-   "dark",
    "color scheme",
-   "abyss",
-   "vscode",
-   "syntax highlighting",
-   "lualine"
+   "dark theme",
+   "vim",
+   "neovim",
+   "abyss"
   ],
   "superseded_by": null
  },
@@ -4304,15 +4364,15 @@
   "superseded_by": null
  },
  "blazkowolf/gruber-darker.nvim": {
-  "ref": "35cb97959ef0",
-  "blurb": "A dark Neovim color scheme ported from the Gruber Darker theme, with configurable bold, italic, underline, and inversion options.",
+  "ref": "0514d905174b",
+  "blurb": "Provides a dark Neovim colorscheme ported from the Gruber Darker theme, with configurable bold, italic, and underline options.",
   "category": "Colorscheme",
   "keywords": [
    "colorscheme",
-   "color scheme",
    "theme",
-   "gruber darker",
-   "dark theme",
+   "gruber",
+   "dark",
+   "color scheme",
    "syntax highlighting"
   ],
   "superseded_by": null
@@ -4726,18 +4786,18 @@
   "superseded_by": null
  },
  "bytebeast/kissaten.nvim": {
-  "ref": "8c2af8812427",
-  "blurb": "A Neovim colorscheme blending cool Tokyonight backgrounds with warm Catppuccin accents, offering five styles with contrast-checked syntax colors and plugin integrations.",
+  "ref": "v1.1.3",
+  "blurb": "A coffee-house colorscheme with five styles, WCAG-checked syntax colors, and integrations for many plugins and terminals.",
   "category": "Colorscheme",
   "keywords": [
    "colorscheme",
    "theme",
    "color scheme",
-   "treesitter",
-   "lsp semantic tokens",
-   "lualine",
-   "catppuccin",
-   "tokyonight"
+   "dark theme",
+   "light theme",
+   "colorblind",
+   "lazyvim",
+   "treesitter"
   ],
   "superseded_by": null
  },
@@ -5506,17 +5566,18 @@
   "superseded_by": null
  },
  "ChmaraX/herdr-nvim": {
-  "ref": "v1.2.2",
-  "blurb": "Provides a persistent Neovim sidebar with a fuzzy file picker and lets you annotate code lines to send as review comments to AI coding agents.",
+  "ref": "v1.4.0",
+  "blurb": "Adds a persistent Neovim sidebar to the herdr workspace with a fuzzy file picker, file tree, previews, and code annotations sent to coding agents.",
   "category": "AI",
   "keywords": [
-   "ai agents",
-   "neovim sidebar",
-   "code annotations",
-   "code review comments",
-   "fuzzy file picker",
-   "herdr",
-   "agent integration"
+   "agent",
+   "sidebar",
+   "code review",
+   "annotations",
+   "fuzzy finder",
+   "file picker",
+   "file tree",
+   "herdr"
   ],
   "superseded_by": null
  },
@@ -5532,6 +5593,22 @@
    "caps lock",
    "language switching",
    "english"
+  ],
+  "superseded_by": null
+ },
+ "chrisatmachine/nvcode-color-schemes.vim": {
+  "ref": "3a0e624a67ec",
+  "blurb": "Provides a collection of Tree-sitter supported Vim colorschemes, including nvcode, onedark, nord, gruvbox, palenight, and snazzy.",
+  "category": "Colorscheme",
+  "keywords": [
+   "colorscheme",
+   "theme",
+   "color scheme",
+   "treesitter",
+   "onedark",
+   "gruvbox",
+   "nord",
+   "syntax highlighting"
   ],
   "superseded_by": null
  },
@@ -5669,6 +5746,22 @@
    "load",
    "packadd",
    "nvim plugins"
+  ],
+  "superseded_by": null
+ },
+ "CiaranMcDonnell/rex-typst": {
+  "ref": "0631fc3d5396",
+  "blurb": "Shows a live preview of Typst documents in a Rex pane beside the editor, with click-to-jump, cursor following, and error navigation.",
+  "category": "Live Preview",
+  "keywords": [
+   "typst",
+   "live preview",
+   "markdown",
+   "latex",
+   "pdf preview",
+   "compilation",
+   "kitty graphics",
+   "rex"
   ],
   "superseded_by": null
  },
@@ -5915,6 +6008,22 @@
   ],
   "superseded_by": null
  },
+ "code-2026-theme/nvim": {
+  "ref": "v2.0.0",
+  "blurb": "A dark and light Neovim colorscheme ported from VS Code's Dark Modern 2026 theme, with tree-sitter, LSP, and plugin highlight support.",
+  "category": "Colorscheme",
+  "keywords": [
+   "colorscheme",
+   "theme",
+   "vscode",
+   "dark modern",
+   "treesitter",
+   "lsp",
+   "light theme",
+   "color scheme"
+  ],
+  "superseded_by": null
+ },
  "codesnap-rs/codesnap": {
   "ref": "v0.14.0",
   "blurb": "Generates image snapshots of code snippets from the command line, with syntax highlighting, line numbers, watermarks, and custom backgrounds.",
@@ -6082,6 +6191,21 @@
   ],
   "superseded_by": null
  },
+ "comfysage/gruvboxed": {
+  "ref": "v3.0.1-rc.0",
+  "blurb": "A cozy retro groove colorscheme with pastel tones, offering configurable contrast and italics, transparent background, and Treesitter support.",
+  "category": "Colorscheme",
+  "keywords": [
+   "colorscheme",
+   "gruvbox",
+   "theme",
+   "retro",
+   "dark",
+   "pastel",
+   "treesitter"
+  ],
+  "superseded_by": null
+ },
  "comfysage/keymaps.nvim": {
   "ref": "f606f66b2aaf",
   "blurb": "Manages and organizes Neovim keybindings through a global table, with grouping and a Telescope picker to browse them.",
@@ -6155,6 +6279,22 @@
    "inline blame",
    "commit history",
    "git blame"
+  ],
+  "superseded_by": null
+ },
+ "craftty-org/gtm.nvim": {
+  "ref": "v0.2.3",
+  "blurb": "Controls the gtm terminal music player from Neovim, with pickers for the queue and library, statusline integration, and theme colors derived from album art.",
+  "category": "Media",
+  "keywords": [
+   "music",
+   "music player",
+   "gtm",
+   "playback control",
+   "statusline",
+   "now playing",
+   "spotify",
+   "audio"
   ],
   "superseded_by": null
  },
@@ -6485,8 +6625,8 @@
   "superseded_by": null
  },
  "daliusd/ghlite.nvim": {
-  "ref": "3dde4eb689de",
-  "blurb": "Lets you list, view, review, and comment on GitHub pull requests from Neovim using the gh CLI.",
+  "ref": "08ec68e8fdb1",
+  "blurb": "Browses, reviews, and comments on GitHub pull requests from Neovim, complementing the web interface rather than replacing it.",
   "category": "GitHub",
   "keywords": [
    "github",
@@ -6494,8 +6634,7 @@
    "pr review",
    "code review",
    "gh cli",
-   "diff",
-   "git",
+   "diffview",
    "comments"
   ],
   "superseded_by": null
@@ -7106,16 +7245,17 @@
   "superseded_by": null
  },
  "deathbeam/slopcode.nvim": {
-  "ref": "5dd2a3a71c48",
-  "blurb": "Provides a streaming AI chat panel inside Neovim that reads files, edits code, and runs commands through an OpenAI-compatible API.",
+  "ref": "38868f1ef3cb",
+  "blurb": "Streaming AI chat with tool use inside Neovim, connecting to any OpenAI-compatible API to read files, edit code, and run commands.",
   "category": "AI",
   "keywords": [
    "ai",
    "chat",
    "agent",
-   "copilot",
-   "openai",
    "llm",
+   "openai",
+   "copilot",
+   "assistant",
    "code generation"
   ],
   "superseded_by": null
@@ -7229,18 +7369,18 @@
   "superseded_by": null
  },
  "delphinus/md-render.nvim": {
-  "ref": "v3.11.2",
-  "blurb": "Renders Markdown inside Neovim with rich formatting, tables, code highlighting, images, video, and Mermaid diagrams in a floating window or tab.",
+  "ref": "v3.15.0",
+  "blurb": "Renders Markdown buffers in Neovim with formatted tables, code blocks, images, video, and Mermaid diagrams inside a floating window, split, tab, or pager.",
   "category": "Markdown and LaTeX",
   "keywords": [
    "markdown",
    "markdown preview",
-   "markdown renderer",
+   "renderer",
    "preview",
    "mermaid",
    "images",
    "tables",
-   "cjk"
+   "live preview"
   ],
   "superseded_by": null
  },
@@ -7669,17 +7809,33 @@
   "superseded_by": null
  },
  "diogo464/kubernetes.nvim": {
-  "ref": "44daf9983456",
-  "blurb": "Fetches Kubernetes resource definitions, including CRDs, from a cluster and feeds them to yaml-language-server for YAML schema validation and completion.",
+  "ref": "6bd4dc6d6367",
+  "blurb": "Fetches resource definitions from your Kubernetes cluster, generates a YAML schema, and patches yaml-language-server so it completes and validates CRD fields in YAML files.",
   "category": "LSP",
   "keywords": [
    "kubernetes",
+   "k8s",
    "yaml",
    "yamlls",
    "crd",
    "schema",
    "autocompletion",
-   "kubectl"
+   "yaml-language-server"
+  ],
+  "superseded_by": null
+ },
+ "dirichy/imselect.nvim": {
+  "ref": "demos",
+  "blurb": "Automatically switches the input method based on editing context and mode, using Tree-sitter to select ASCII for code and math and restore your IME for text.",
+  "category": "Editing Support",
+  "keywords": [
+   "ime",
+   "input method",
+   "cjk",
+   "treesitter",
+   "autocompletion",
+   "fcitx5",
+   "i18n"
   ],
   "superseded_by": null
  },
@@ -7773,18 +7929,18 @@
   "superseded_by": null
  },
  "dmtrKovalenko/fff": {
-  "ref": "0.11.1-nightly.d1c7dd4",
-  "blurb": "Provides fuzzy file and content search in Neovim with typo-resistant matching, frecency ranking, and a background file watcher.",
+  "ref": "0.11.1-nightly.0099951",
+  "blurb": "Provides a fuzzy file and content search picker for Neovim with typo-tolerant matching, frecency ranking, and live grep.",
   "category": "Fuzzy Finder",
   "keywords": [
-   "fuzzy finder",
    "file search",
-   "grep",
-   "picker",
-   "frecency",
+   "fuzzy finder",
+   "fzf",
    "live grep",
-   "fzf alternative",
-   "search"
+   "picker",
+   "find files",
+   "ripgrep",
+   "frecency"
   ],
   "superseded_by": null
  },
@@ -7955,30 +8111,30 @@
   "superseded_by": null
  },
  "dont-be-evil-company/kulala.nvim": {
-  "ref": "v7.0.0",
-  "blurb": "Send HTTP, GraphQL, gRPC, and WebSocket requests from Neovim .http files with variables, scripting, and response formatting.",
+  "ref": "v8.1.1",
+  "blurb": "Run HTTP, GraphQL, gRPC, and WebSocket requests from .http files inside Neovim, with variables, scripting, and response formatting.",
   "category": "External Resource",
   "keywords": [
-   "http client",
    "rest client",
-   "graphql",
-   "grpc",
-   "websocket",
+   "http client",
    "api testing",
-   "curl",
-   ".http files"
+   "graphql client",
+   "grpc client",
+   "websocket client",
+   "http files",
+   "curl"
   ],
   "superseded_by": null
  },
  "dont-be-evil-company/nvpm-client": {
-  "ref": "v3.12.0",
-  "blurb": "Installs and manages Tree-sitter parsers, LSP servers, DAP servers, linters, and formatters from many package sources through one CLI.",
+  "ref": "v3.13.1",
+  "blurb": "Installs and manages Tree-sitter parsers, LSP and DAP servers, linters, and formatters from package registries like npm, PyPI, and Go.",
   "category": "Dependency Management",
   "keywords": [
    "package manager",
    "lsp installer",
+   "dap installer",
    "tree-sitter",
-   "dap",
    "formatter",
    "linter",
    "nvpm",
@@ -8570,17 +8726,17 @@
   "superseded_by": null
  },
  "editor-code-assistant/eca-nvim": {
-  "ref": "fb2331c4a3e3",
-  "blurb": "Embeds the ECA (Editor Code Assistant) AI coding assistant in Neovim, letting you chat with an LLM about your code.",
+  "ref": "7a5cc994e332",
+  "blurb": "Embeds the ECA (Editor Code Assistant) AI coding assistant in Neovim with a chat interface for asking questions and editing code.",
   "category": "AI",
   "keywords": [
    "ai",
    "llm",
    "chat",
    "assistant",
-   "code assistant",
    "copilot",
-   "ai chat"
+   "code assistant",
+   "editor code assistant"
   ],
   "superseded_by": null
  },
@@ -8617,16 +8773,17 @@
   "superseded_by": null
  },
  "eero-lehtinen/oklch-color-picker.nvim": {
-  "ref": "v5.0.6",
-  "blurb": "Highlights colors in buffers and lets you select and edit them with a graphical picker supporting hex, CSS, Tailwind, and custom formats.",
+  "ref": "v5.0.7",
+  "blurb": "Highlights color values in buffers and opens a graphical Oklch color picker to visually select and edit them.",
   "category": "Color",
   "keywords": [
    "color picker",
    "color highlighter",
-   "hex colors",
-   "css colors",
    "oklch",
-   "tailwind colors",
+   "hex color",
+   "css color",
+   "lsp color",
+   "graphical picker",
    "color editing"
   ],
   "superseded_by": null
@@ -8920,18 +9077,17 @@
   "superseded_by": null
  },
  "ember-theme/nvim": {
-  "ref": "6f8ca3d0f228",
-  "blurb": "Provides a warm, nearly monochrome Neovim colorscheme with dark, soft, light, and lighter variants plus auto light/dark switching.",
+  "ref": "9e96ec4690bf",
+  "blurb": "A warm, nearly monochrome Neovim colorscheme with dark, light, and transparent variants and support for many popular plugins.",
   "category": "Colorscheme",
   "keywords": [
    "colorscheme",
    "theme",
    "color scheme",
-   "neovim theme",
    "dark theme",
    "light theme",
-   "ember",
-   "appearance"
+   "transparent background",
+   "neovim theme"
   ],
   "superseded_by": null
  },
@@ -9254,6 +9410,21 @@
   ],
   "superseded_by": null
  },
+ "ETieppo/scaled_markdown.nvim": {
+  "ref": "848eff7f1d85",
+  "blurb": "Renders Markdown files in the buffer with scaled headings, styled lists, tables, code blocks, callouts, and LaTeX, revealing raw source on the cursor line.",
+  "category": "Markdown and LaTeX",
+  "keywords": [
+   "markdown",
+   "renderer",
+   "preview",
+   "headings",
+   "treesitter",
+   "conceal",
+   "inline rendering"
+  ],
+  "superseded_by": null
+ },
  "euclio/vim-markdown-composer": {
   "ref": "4f53f1c6e41c",
   "blurb": "Shows a live browser preview of the HTML rendered from the Markdown buffer as you edit it.",
@@ -9363,17 +9534,18 @@
   "superseded_by": null
  },
  "evergardentheme/nvim": {
-  "ref": "c8e5e7e67a36",
-  "blurb": "A cozy Neovim colorscheme with winter, fall, spring, and summer variants and configurable accent colors for comfortable, readable coding.",
+  "ref": "414f209dbaa9",
+  "blurb": "A cozy Neovim colorscheme with winter, fall, spring, and summer variants, accent color choices, and configurable editor highlight overrides.",
   "category": "Colorscheme",
   "keywords": [
    "colorscheme",
    "theme",
-   "color scheme",
    "evergarden",
    "everforest",
    "nord",
-   "catppuccin"
+   "catppuccin",
+   "color scheme",
+   "highlight"
   ],
   "superseded_by": null
  },
@@ -9404,6 +9576,21 @@
    "nvim setup",
    "fork template",
    "defaults"
+  ],
+  "superseded_by": null
+ },
+ "eysoge/hamal.nvim": {
+  "ref": "10684cae49bd",
+  "blurb": "Navigates to any visible line by recursively splitting the window into regions you narrow down with a few keystrokes.",
+  "category": "Motion",
+  "keywords": [
+   "navigation",
+   "line jump",
+   "cursor movement",
+   "motion",
+   "region split",
+   "easy motion",
+   "jump"
   ],
   "superseded_by": null
  },
@@ -10142,17 +10329,17 @@
   "superseded_by": null
  },
  "fouladi/ccrypt-wrapper.nvim": {
-  "ref": "6394b779aba9",
-  "blurb": "Encrypt and decrypt buffer contents or files using the ccrypt command-line tool, with commands for password-protected encryption and decryption.",
+  "ref": "1.1.0",
+  "blurb": "Encrypts and decrypts the current buffer or file with ccrypt, including changing passwords and wiping plaintext from memory.",
   "category": "Utility",
   "keywords": [
    "encryption",
    "decryption",
    "ccrypt",
-   "security",
    "password",
-   "buffer",
-   "file"
+   "secure buffer",
+   "file encryption",
+   "cryptography"
   ],
   "superseded_by": null
  },
@@ -10246,18 +10433,18 @@
   "superseded_by": null
  },
  "frankroeder/parrot.nvim": {
-  "ref": "v3.0.0",
-  "blurb": "Integrates LLM APIs into Neovim for on-demand text generation, editing, and chat sessions in native buffers.",
+  "ref": "v3.0.1",
+  "blurb": "Generates, edits, and chats about code in Neovim buffers using LLM APIs such as OpenAI, Anthropic, Gemini, xAI, and local Ollama, with commands driven by your own prompts.",
   "category": "AI",
   "keywords": [
    "llm",
    "ai",
    "chatgpt",
    "openai",
+   "code generation",
+   "text editing",
    "ollama",
-   "chat",
-   "text generation",
-   "anthropic"
+   "chat"
   ],
   "superseded_by": null
  },
@@ -10780,8 +10967,8 @@
   "superseded_by": null
  },
  "ghostbuster91/nvim-next": {
-  "ref": "9c71ab7dd934",
-  "blurb": "Provides a repeatable-movement engine so custom motions like next diagnostic or next git hunk can be repeated with ; and ,.",
+  "ref": "fb52085fb3ad",
+  "blurb": "Provides a repeatable movement engine that lets motions like next diagnostic, next git hunk, and treesitter jumps be repeated with ; and ,.",
   "category": "Motion",
   "keywords": [
    "motion",
@@ -10790,7 +10977,8 @@
    "jump",
    "navigation",
    "keybinding",
-   "treesitter"
+   "gitsigns",
+   "diagnostics"
   ],
   "superseded_by": null
  },
@@ -11171,18 +11359,18 @@
   "superseded_by": null
  },
  "GustavEikaas/easy-dotnet.nvim": {
-  "ref": "09b2101fe0ad",
-  "blurb": "Adds .NET development workflows to Neovim, including Roslyn LSP, debugging, test running, package management, and solution and project handling.",
+  "ref": "775a0771b041",
+  "blurb": "Runs, debugs, and tests .NET projects in Neovim, with solution and package management, Roslyn LSP integration, and a test runner.",
   "category": "Programming Languages Support",
   "keywords": [
    "dotnet",
    "c#",
-   "f#",
    "csharp",
+   "f#",
    "roslyn",
-   "lsp",
    "debugging",
-   "test runner"
+   "test runner",
+   "neotest"
   ],
   "superseded_by": null
  },
@@ -11355,17 +11543,18 @@
   "superseded_by": null
  },
  "Hajime-Suzuki/vuffers.nvim": {
-  "ref": "4da32925b5c2",
-  "blurb": "Shows open buffers in an always-visible vertical sidebar with sorting, pinning, renaming, and reordering.",
+  "ref": "72dc71be4a33",
+  "blurb": "Shows open buffers in a persistent vertical split window with sorting, pinning, renaming, and shortcuts for navigating between them.",
   "category": "Buffers",
   "keywords": [
    "buffers",
    "buffer list",
-   "sidebar",
-   "navigation",
    "buffer manager",
-   "split window",
-   "vertical"
+   "buffer navigation",
+   "vertical split",
+   "sidebar",
+   "buffer switcher",
+   "pinned buffers"
   ],
   "superseded_by": null
  },
@@ -12159,6 +12348,21 @@
   ],
   "superseded_by": null
  },
+ "huacnlee/nsvim": {
+  "ref": "v0.2.5",
+  "blurb": "A standalone modal code editor with Vim keybindings, tree-sitter syntax awareness, LSP support, fuzzy file finding and project search, drawn with native platform views.",
+  "category": "Editing Support",
+  "keywords": [
+   "vim",
+   "modal editor",
+   "text editor",
+   "lsp",
+   "tree-sitter",
+   "fuzzy finder",
+   "neovim alternative"
+  ],
+  "superseded_by": null
+ },
  "HUAHUAI23/nvim64": {
   "ref": "v2.2",
   "blurb": "A portable Neovim IDE configuration providing LSP, debugging, formatting, and markdown support for several languages.",
@@ -12190,17 +12394,18 @@
   "superseded_by": null
  },
  "huantrinh1802/m_taskwarrior_d.nvim": {
-  "ref": "v0.10.0",
-  "blurb": "Manages Taskwarrior tasks from Neovim, syncing Markdown checkboxes to Taskwarrior and showing tasks, due dates, and queries inline.",
+  "ref": "v0.12.0",
+  "blurb": "Manage Taskwarrior tasks from Neovim: sync markdown checkboxes, query, view, add, and edit tasks without leaving the editor.",
   "category": "Note Taking",
   "keywords": [
    "taskwarrior",
    "task management",
    "todo",
    "markdown",
-   "tasks",
+   "checklist",
+   "note taking",
    "productivity",
-   "note taking"
+   "gtd"
   ],
   "superseded_by": null
  },
@@ -12235,18 +12440,18 @@
   "superseded_by": null
  },
  "huggingface/llm.nvim": {
-  "ref": "fba54982924b",
-  "blurb": "Provides ghost-text code completion in Neovim using large language models via a configurable HTTP backend.",
+  "ref": "4b359f9fa254",
+  "blurb": "Provides AI ghost-text code completion in Neovim using models served by the Hugging Face Inference API, Ollama, or an OpenAI-compatible endpoint.",
   "category": "Completion",
   "keywords": [
-   "llm",
-   "ai",
-   "code completion",
    "autocompletion",
+   "ai",
+   "llm",
    "ghost text",
+   "code completion",
    "copilot",
-   "huggingface",
-   "ollama"
+   "ollama",
+   "huggingface"
   ],
   "superseded_by": null
  },
@@ -13049,17 +13254,17 @@
   "superseded_by": null
  },
  "ivantokar/xmap.nvim": {
-  "ref": "v0.8.3",
-  "blurb": "Shows a side-panel minimap of the whole buffer with symbol and comment highlights and keyboard jump navigation.",
+  "ref": "v0.9.1",
+  "blurb": "Displays an Xcode-style minimap of the current buffer with keyboard navigation and Tree-sitter structural highlighting for jumping around code.",
   "category": "Scrolling",
   "keywords": [
    "minimap",
    "code overview",
    "navigation",
+   "tree-sitter",
+   "jump",
    "scrollbar",
-   "treesitter",
-   "symbols",
-   "jump"
+   "symbols"
   ],
   "superseded_by": null
  },
@@ -13746,32 +13951,32 @@
   "superseded_by": null
  },
  "jecaro/fugitive-difftool.nvim": {
-  "ref": "b6ab175c3eee",
-  "blurb": "Browse diffs between two Git revisions file by file through the quickfix list, stepping through each changed file one at a time.",
+  "ref": "160fc59327e5",
+  "blurb": "Loads a full git diff between two branches or commits into the quickfix list, one entry per changed file, and provides commands to jump between them for code review.",
   "category": "Git",
   "keywords": [
-   "git",
-   "difftool",
-   "fugitive",
-   "quickfix",
    "diff",
+   "git diff",
+   "quickfix",
    "code review",
-   "branch comparison"
+   "fugitive",
+   "branch comparison",
+   "commit diff",
+   "difftool"
   ],
   "superseded_by": null
  },
  "jecaro/ghcid-error-file.nvim": {
-  "ref": "d398699fa5c3",
-  "blurb": "Parses the error file produced by ghcid or ghciwatch and fills Neovim's quickfix list with the Haskell compile errors.",
+  "ref": "140bb3d1fa52",
+  "blurb": "Parses the error file produced by ghcid or ghciwatch and loads Haskell compile errors into Neovim's quickfix list.",
   "category": "Quickfix",
   "keywords": [
    "haskell",
    "ghcid",
    "ghciwatch",
    "quickfix",
-   "error file",
-   "compile errors",
-   "ghc"
+   "error list",
+   "lsp alternative"
   ],
   "superseded_by": null
  },
@@ -13912,18 +14117,18 @@
   "superseded_by": null
  },
  "JeromeTDev/fedora-dev-bootstrap": {
-  "ref": "c8fc2c9d7150",
-  "blurb": "Bootstraps a Fedora developer workstation with Ansible: packages, Flatpaks, fonts, runtimes, Neovim config, and GNU Stow managed dotfiles.",
-  "category": "OS-specific",
+  "ref": "e830c65c243f",
+  "blurb": "Bootstraps a complete Fedora developer workstation with Ansible, installing packages, Flatpaks, fonts, runtimes and Stow-managed dotfiles including a Neovim config.",
+  "category": "Pre-made Configuration",
   "keywords": [
    "fedora",
-   "bootstrap",
    "ansible",
    "dotfiles",
-   "workstation setup",
-   "linux",
+   "development environment",
    "stow",
-   "developer environment"
+   "niri",
+   "lazyvim",
+   "workstation setup"
   ],
   "superseded_by": null
  },
@@ -14004,18 +14209,17 @@
   "superseded_by": null
  },
  "Jezda1337/nvim-html-css": {
-  "ref": "3f246f6166e7",
-  "blurb": "Provides CSS class and id autocompletion, hover, and go-to-definition for HTML files by scanning linked, inline, and configured stylesheets.",
-  "category": "LSP",
+  "ref": "4082a559e74a",
+  "blurb": "Provides CSS class and id autocompletion, hover, go-to-definition, and peek for HTML and related template files by running an in-process LSP.",
+  "category": "Completion",
   "keywords": [
    "css",
    "html",
-   "intellisense",
    "autocompletion",
-   "nvim-cmp",
-   "blink.cmp",
-   "class completion",
-   "id completion"
+   "intellisense",
+   "lsp",
+   "hover",
+   "go to definition"
   ],
   "superseded_by": null
  },
@@ -14035,18 +14239,18 @@
   "superseded_by": null
  },
  "JFryy/systemd-lsp": {
-  "ref": "v2026.09.28",
-  "blurb": "Language server for systemd unit files that provides syntax analysis, diagnostics, context-aware autocompletion, hover documentation, and formatting.",
+  "ref": "v2026.12.03",
+  "blurb": "Provides LSP features like diagnostics, autocompletion, hover documentation, and formatting for systemd unit and podman quadlet files.",
   "category": "LSP",
   "keywords": [
    "systemd",
    "lsp",
    "language server",
    "unit files",
-   "diagnostics",
    "autocompletion",
-   "systemd units",
-   "podman quadlet"
+   "diagnostics",
+   "podman quadlet",
+   "formatting"
   ],
   "superseded_by": null
  },
@@ -14113,16 +14317,17 @@
   "superseded_by": null
  },
  "jiaoshijie/undotree": {
-  "ref": "ae312c61558e",
-  "blurb": "Visualizes Neovim's internal undo tree and lets you jump between undo states with diff preview.",
-  "category": "Editing Support",
+  "ref": "3fa4a39342f3",
+  "blurb": "Visualizes Neovim's internal undo tree, letting you browse undo states and preview diffs between them.",
+  "category": "Utility",
   "keywords": [
    "undo",
    "undotree",
    "undo history",
-   "undo branches",
+   "history",
+   "visualizer",
    "diff preview",
-   "history"
+   "redo"
   ],
   "superseded_by": null
  },
@@ -14752,16 +14957,17 @@
   "superseded_by": null
  },
  "jtprogru/pack-ui.nvim": {
-  "ref": "v0.2.0",
-  "blurb": "Floating-window UI for Neovim's built-in vim.pack plugin manager, showing plugin status and letting you update marked plugins or all at once.",
+  "ref": "v0.2.1",
+  "blurb": "Provides a floating window to view and update plugins managed by Neovim's built-in vim.pack, with mark-driven pointwise or bulk updates.",
   "category": "Plugin Manager",
   "keywords": [
-   "plugin manager",
    "vim.pack",
+   "plugin manager",
    "package manager",
    "update plugins",
    "floating window",
-   "neovim plugins"
+   "plugin updater",
+   "ui"
   ],
   "superseded_by": null
  },
@@ -14809,6 +15015,21 @@
    "offline dictionary",
    "pronunciation",
    "word lookup"
+  ],
+  "superseded_by": null
+ },
+ "jugarpeupv/processmonitor.nvim": {
+  "ref": "414605d8b276",
+  "blurb": "View and manage system processes inside Neovim buffers, including killing processes, filtering by name or port, sorting by CPU or memory, and inspecting open files.",
+  "category": "Utility",
+  "keywords": [
+   "process manager",
+   "ps aux",
+   "kill process",
+   "lsof",
+   "system monitor",
+   "task manager",
+   "process list"
   ],
   "superseded_by": null
  },
@@ -15238,6 +15459,22 @@
   ],
   "superseded_by": null
  },
+ "kawre/mochi.nvim": {
+  "ref": "v0.13.0",
+  "blurb": "Build reactive Neovim UIs and TUIs declaratively with HTML-like elements and CSS-like props, laid out and drawn by a Rust engine.",
+  "category": "UI",
+  "keywords": [
+   "ui framework",
+   "tui",
+   "declarative ui",
+   "flexbox",
+   "css grid",
+   "layout engine",
+   "reactive",
+   "components"
+  ],
+  "superseded_by": null
+ },
  "kawre/neotab.nvim": {
   "ref": "e99d3e28c5a2",
   "blurb": "Jump the cursor out of brackets, parentheses, and quotes with Tab or Shift-Tab while typing, instead of inserting an indent.",
@@ -15447,18 +15684,18 @@
   "superseded_by": null
  },
  "kezhenxu94/kube.nvim": {
-  "ref": "0fb1165865d0",
-  "blurb": "Browse and manage Kubernetes resources in Neovim buffers: list pods and deployments, edit YAML and write to apply, delete lines to delete resources, and view logs.",
+  "ref": "30664da6e9ae",
+  "blurb": "Browses and edits Kubernetes resources as Vim buffers, letting you view, apply, delete, and operate on cluster objects with kubectl-style commands.",
   "category": "External Resource",
   "keywords": [
    "kubernetes",
    "k8s",
    "kubectl",
    "helm",
-   "cluster",
-   "devops",
-   "resource management",
-   "yaml"
+   "cluster management",
+   "yaml",
+   "pods",
+   "devops"
   ],
   "superseded_by": null
  },
@@ -15610,6 +15847,20 @@
   ],
   "superseded_by": null
  },
+ "KittenMittenGames/git-remote-url.nvim": {
+  "ref": "6d3794c0d944",
+  "blurb": "Adds commands to copy the git remote URL for the main branch or the current branch to the clipboard.",
+  "category": "Git",
+  "keywords": [
+   "git",
+   "remote url",
+   "clipboard",
+   "copy link",
+   "github",
+   "branch"
+  ],
+  "superseded_by": null
+ },
  "kiyoon/nvim-hand-gesture": {
   "ref": "dc0242e53c2e",
   "blurb": "Controls Neovim with webcam hand gesture recognition, running a Python model in Docker and sending commands to Neovim over its socket.",
@@ -15670,17 +15921,18 @@
   "superseded_by": null
  },
  "kjuq/skkelua.nvim": {
-  "ref": "b7f069f48df0",
-  "blurb": "Provides an SKK Japanese input method for Neovim, converting typed romaji into kana and kanji using dictionary files.",
+  "ref": "8622084d344e",
+  "blurb": "Provides an SKK Japanese input method for Neovim, using dictionary files and Neovim's built-in completion menu to enter and convert kana to kanji.",
   "category": "Editing Support",
   "keywords": [
-   "ime",
-   "japanese input",
    "skk",
+   "japanese input",
+   "ime",
    "input method",
-   "romaji",
-   "kana",
-   "henkan conversion"
+   "japanese",
+   "henkan",
+   "kanji conversion",
+   "kana"
   ],
   "superseded_by": null
  },
@@ -15956,6 +16208,21 @@
   ],
   "superseded_by": null
  },
+ "kristijanhusak/org-lsp": {
+  "ref": "nightly",
+  "blurb": "Provides an LSP server for Orgmode files, adding completion, diagnostics, and navigation for agenda items and links in Neovim.",
+  "category": "LSP",
+  "keywords": [
+   "orgmode",
+   "org-mode",
+   "language server",
+   "lsp",
+   "org agenda",
+   "completion",
+   "autocompletion"
+  ],
+  "superseded_by": null
+ },
  "kristijanhusak/vim-dadbod-completion": {
   "ref": "8c65c6b02e84",
   "blurb": "Autocompletes database table names and columns while editing SQL buffers, using vim-dadbod connections.",
@@ -15973,17 +16240,17 @@
   "superseded_by": null
  },
  "kristijanhusak/vim-dadbod-ui": {
-  "ref": "afd07819d8ef",
-  "blurb": "Provides a sidebar drawer to browse database connections, schemas, and tables, and to save and run SQL queries from Neovim.",
+  "ref": "0295f0360f9f",
+  "blurb": "Browse database connections, schemas, and tables in a sidebar, and save and run SQL queries from within the editor.",
   "category": "Database",
   "keywords": [
    "database",
    "sql",
    "dadbod",
    "query",
-   "db client",
-   "database explorer",
-   "sql client"
+   "sidebar",
+   "database client",
+   "sql runner"
   ],
   "superseded_by": null
  },
@@ -16199,6 +16466,21 @@
   ],
   "superseded_by": null
  },
+ "kvoon3/x18n.nvim": {
+  "ref": "ede13c53399e",
+  "blurb": "Integrates the x18n language server into Neovim, showing inline translations, key usage counts, hover and rename, and diagnostics for i18n locale files.",
+  "category": "LSP",
+  "keywords": [
+   "i18n",
+   "internationalization",
+   "translation",
+   "localization",
+   "lsp",
+   "locale files",
+   "inline translations"
+  ],
+  "superseded_by": null
+ },
  "kvrohit/rasmus.nvim": {
   "ref": "49f7ee7bf3eb",
   "blurb": "A dark and monochrome color scheme for Neovim ported from a Sublime Text theme, with tree-sitter, LSP, and plugin highlight support.",
@@ -16350,6 +16632,22 @@
   ],
   "superseded_by": null
  },
+ "kyza-builds/xeno.nvim": {
+  "ref": "xeno@1.1.1",
+  "blurb": "Generates complete Neovim colorschemes from background and accent color seeds, with light/dark adaptation, custom shades, export, and plugin integration.",
+  "category": "Colorscheme Creation",
+  "keywords": [
+   "colorscheme",
+   "colorscheme generator",
+   "theme",
+   "oklch",
+   "color palette",
+   "neovim colorscheme",
+   "accent color",
+   "light dark mode"
+  ],
+  "superseded_by": null
+ },
  "kyzabuilds/xeno.nvim": {
   "ref": "xeno@1.1.1",
   "blurb": "Generates a complete Neovim colorscheme from background and accent color seeds, with per-plugin theming and export support.",
@@ -16460,8 +16758,8 @@
   "superseded_by": null
  },
  "lazyverilog/LazyVerilog": {
-  "ref": "v2.1.2",
-  "blurb": "A SystemVerilog language server providing formatting, linting, navigation, hover, completion, inlay hints, and RTL code actions in Neovim.",
+  "ref": "v2.3.1",
+  "blurb": "SystemVerilog language server providing formatting, linting, completion, hover, navigation, and RTL code actions for Verilog and SystemVerilog projects.",
   "category": "LSP",
   "keywords": [
    "systemverilog",
@@ -16469,8 +16767,9 @@
    "lsp",
    "language server",
    "rtl",
-   "hdl",
-   "autocompletion"
+   "autocompletion",
+   "linting",
+   "fpga"
   ],
   "superseded_by": null
  },
@@ -16747,16 +17046,18 @@
   "superseded_by": null
  },
  "lewis6991/async.nvim": {
-  "ref": "734e3386dbdf",
-  "blurb": "Provides a structured async/coroutine API for Neovim plugins to wait on timers and callbacks without blocking the event loop.",
+  "ref": "028d843a892b",
+  "blurb": "Provides a structured concurrency async/await library for writing Neovim plugin code that waits on timers, callbacks, and child tasks without blocking the event loop.",
   "category": "Neovim Lua Development",
   "keywords": [
    "async",
+   "await",
    "coroutine",
-   "lua library",
    "concurrency",
-   "event loop",
-   "await"
+   "lua library",
+   "callback",
+   "plugin development",
+   "structured concurrency"
   ],
   "superseded_by": null
  },
@@ -16968,18 +17269,18 @@
   "superseded_by": null
  },
  "linden-project/linny.vim": {
-  "ref": "v0.9.1",
-  "blurb": "Manages a personal wiki and document database of Markdown files with front matter, offering a menu, indexing, and navigation between notes.",
+  "ref": "v0.10.0",
+  "blurb": "Manages a personal wiki and document database built from Markdown files with front matter, offering a menu to browse, create, and link notes.",
   "category": "Note Taking",
   "keywords": [
    "wiki",
-   "notes",
    "note taking",
    "markdown",
    "zettelkasten",
-   "personal knowledge base",
-   "document database",
-   "front matter"
+   "knowledge base",
+   "personal wiki",
+   "front matter",
+   "notes"
   ],
   "superseded_by": null
  },
@@ -17118,17 +17419,16 @@
   "superseded_by": null
  },
  "litoj/reform.nvim": {
-  "ref": "fec4dad55a07",
-  "blurb": "Reformats LSP documentation into a consistent structure with clickable links and floating input/select popups.",
+  "ref": "6eacaea44a90",
+  "blurb": "Reformats LSP documentation and signature help into a consistent style, adds clickable links, and shows vim.ui.input and select prompts in floating windows.",
   "category": "LSP",
   "keywords": [
-   "lsp",
-   "documentation",
-   "docs",
-   "hover",
+   "lsp docs",
    "signature help",
-   "links",
-   "ui",
+   "documentation",
+   "clickable links",
+   "treesitter",
+   "hover",
    "markdown"
   ],
   "superseded_by": null
@@ -17256,17 +17556,17 @@
   "superseded_by": null
  },
  "lmilojevicc/herdr-splits.nvim": {
-  "ref": "v0.5.3",
-  "blurb": "Lets you move and resize between Neovim splits and Herdr terminal panes with the same keys, as if they were one editor.",
+  "ref": "v0.5.4",
+  "blurb": "Navigates and resizes window splits seamlessly across Neovim and Herdr terminal panes, with wrap-around and zoom-aware behavior.",
   "category": "Split and Window",
   "keywords": [
-   "split navigation",
-   "window resizing",
+   "splits",
+   "window navigation",
+   "resize",
    "herdr",
-   "pane navigation",
    "terminal multiplexer",
-   "smart splits",
-   "split resize"
+   "pane",
+   "mux"
   ],
   "superseded_by": null
  },
@@ -18276,16 +18576,17 @@
   "superseded_by": null
  },
  "ManuLinares/nvim-c3": {
-  "ref": "584498c6b1d1",
-  "blurb": "Adds C3 language support to Neovim, including filetype detection, syntax highlighting, LSP setup, formatting, and diagnostics.",
-  "category": "Programming Languages Support",
+  "ref": "f75be3ffe3e3",
+  "blurb": "Adds C3 language support to Neovim, including LSP setup, tree-sitter highlighting, formatting, filetype detection, and syntax files.",
+  "category": "Language",
   "keywords": [
    "c3",
-   "c3lang",
-   "language support",
+   "c3 language",
+   "neovim",
    "lsp",
-   "syntax highlighting",
    "tree-sitter",
+   "syntax highlighting",
+   "formatting",
    "filetype"
   ],
   "superseded_by": null
@@ -18521,17 +18822,18 @@
   "superseded_by": null
  },
  "masisz/wisteria.nvim": {
-  "ref": "c55d79b1ffcc",
-  "blurb": "A dark Neovim colorscheme with soft purples, blues, and greens, tuned for transparent terminal backgrounds and LazyVim.",
+  "ref": "10af7f1f0dd9",
+  "blurb": "Installs a dark (or light) purple-toned colorscheme with transparency support and matching extras for lualine, WezTerm, Starship, and tmux.",
   "category": "Colorscheme",
   "keywords": [
    "colorscheme",
    "theme",
    "dark theme",
-   "color scheme",
+   "light theme",
+   "purple",
    "transparent",
-   "lazyvim",
-   "syntax highlighting"
+   "wisteria",
+   "lualine"
   ],
   "superseded_by": null
  },
@@ -18581,17 +18883,17 @@
   "superseded_by": null
  },
  "Massolari/neoment": {
-  "ref": "b128ae5e4d6a",
-  "blurb": "A Matrix protocol chat client for Neovim that lets you list, join, and read rooms, send and edit messages, and handle media without leaving the editor.",
-  "category": "Media",
+  "ref": "aca24a6befc0",
+  "blurb": "A Matrix chat client that lets you browse rooms, send and edit messages, and react to messages without leaving Neovim.",
+  "category": "External Resource",
   "keywords": [
    "matrix",
    "chat",
-   "messaging",
    "instant messaging",
    "matrix client",
-   "communication",
-   "rooms"
+   "rooms",
+   "e2ee",
+   "communication"
   ],
   "superseded_by": null
  },
@@ -18898,15 +19200,16 @@
   "superseded_by": null
  },
  "mbrea-c/fibrous.nvim": {
-  "ref": "7b8a71b4c402",
-  "blurb": "Lets Neovim plugin authors build interactive UIs declaratively with components, hooks, and a virtual DOM rendered inline in buffers.",
-  "category": "UI",
+  "ref": "498444adfd5b",
+  "blurb": "A declarative, component-based UI framework for building React-like plugin interfaces with a virtual DOM, hooks, and inline rendering in Neovim.",
+  "category": "Neovim Lua Development",
   "keywords": [
    "ui framework",
-   "declarative ui",
-   "react",
    "vdom",
-   "components",
+   "react",
+   "component",
+   "hooks",
+   "declarative ui",
    "plugin development",
    "lua"
   ],
@@ -19142,33 +19445,49 @@
   "superseded_by": null
  },
  "melkyr/learn-vim": {
-  "ref": "4f2152d11a8b",
-  "blurb": "Runs an interactive in-editor tutorial that teaches Vim modal editing and basic commands through explanation and practice panes with saved progress.",
-  "category": "Game",
+  "ref": "cebe4ba6f6a0",
+  "blurb": "Provides an interactive in-editor tutorial with split panes for lessons and exercises to learn Vim's modal editing and basic commands.",
+  "category": "Editing Support",
   "keywords": [
    "vim tutorial",
    "learn vim",
    "interactive tutorial",
    "modal editing",
    "vimtutor",
-   "neovim learning",
+   "beginner",
    "practice exercises"
   ],
   "superseded_by": null
  },
+ "melopilosyan/rspec-integrated.nvim": {
+  "ref": "681dd6056d8e",
+  "blurb": "Runs RSpec spec files and individual test examples, showing failures as Neovim diagnostics, quickfix entries, or an interactive terminal session.",
+  "category": "Test",
+  "keywords": [
+   "rspec",
+   "ruby",
+   "testing",
+   "test runner",
+   "diagnostics",
+   "quickfix",
+   "tdd",
+   "debugging"
+  ],
+  "superseded_by": null
+ },
  "meowshed/meow.review.nvim": {
-  "ref": "v0.2.2",
-  "blurb": "Annotate code with typed review comments in Neovim and export them as Markdown for AI agents to act on.",
+  "ref": "v0.3.1",
+  "blurb": "Adds typed review annotations (issue, suggestion, note) to code in Neovim and exports them as Markdown for AI coding agents to act on.",
   "category": "AI",
   "keywords": [
    "code review",
    "annotations",
-   "ai",
    "comments",
-   "markdown export",
    "ai agent",
-   "codecompanion",
-   "avante"
+   "markdown export",
+   "prompt",
+   "review workflow",
+   "inline notes"
   ],
   "superseded_by": null
  },
@@ -19265,17 +19584,16 @@
   "superseded_by": null
  },
  "mfussenegger/nvim-ansible": {
-  "ref": "c7f595d568b5",
-  "blurb": "Runs Ansible playbooks and roles from Neovim and sets filetype, keyword lookup, and file paths for Ansible YAML files.",
-  "category": "Code Runner",
+  "ref": "8bd3df762669",
+  "blurb": "Adds Ansible filetype detection, ansible-doc lookup, role file navigation with gf, and a function to run playbooks or roles.",
+  "category": "Language",
   "keywords": [
    "ansible",
    "playbook",
    "yaml",
-   "run",
-   "ftdetect",
-   "ansible-doc",
-   "configuration management"
+   "filetype",
+   "configuration management",
+   "devops"
   ],
   "superseded_by": null
  },
@@ -19856,16 +20174,16 @@
   "superseded_by": null
  },
  "mitchpaulus/autocorrect.vim": {
-  "ref": "30fae214ee11",
-  "blurb": "Automatically corrects common misspellings in insert mode using a list of abbreviation-based corrections, and lets you add your own entries.",
+  "ref": "e007d54268a9",
+  "blurb": "Automatically corrects common misspellings as you type using Vim abbreviations, with a personal list you can extend.",
   "category": "Editing Support",
   "keywords": [
    "autocorrect",
-   "spell check",
-   "typo",
-   "misspelling",
-   "abbreviation",
-   "autocompletion"
+   "spelling",
+   "typos",
+   "abbreviations",
+   "autocompletion",
+   "misspellings"
   ],
   "superseded_by": null
  },
@@ -19947,15 +20265,16 @@
   "superseded_by": null
  },
  "MoaidHathot/Neovim-Moaid": {
-  "ref": "536a846e8aae",
-  "blurb": "A personal Neovim configuration for Windows and Linux with .NET and C# support out of the box.",
+  "ref": "ab62d6ab31d6",
+  "blurb": "A personal Neovim configuration with .NET and C# support, keybindings, and preinstalled tools for Windows and Linux.",
   "category": "Pre-made Configuration",
   "keywords": [
    "neovim config",
    "dotfiles",
-   "premade configuration",
    "dotnet",
    "c#",
+   "premade configuration",
+   "nvim setup",
    "windows",
    "linux"
   ],
@@ -20025,17 +20344,17 @@
   "superseded_by": null
  },
  "monoira/interesting": {
-  "ref": "2e3f0657e18c",
-  "blurb": "A curated list of programming-related YouTubers, conference talks, videos, and podcasts for developers.",
+  "ref": "6cd02f0cd2c1",
+  "blurb": "A curated list of programming-related YouTube channels, conference talks, videos, and podcasts to watch and learn from.",
   "category": "External Resource",
   "keywords": [
+   "programming videos",
    "youtube",
    "talks",
    "podcasts",
-   "programming videos",
-   "list",
-   "resources",
-   "learning"
+   "learning resources",
+   "watch",
+   "curated list"
   ],
   "superseded_by": null
  },
@@ -20097,6 +20416,21 @@
    "language server manager",
    "telescope",
    "lsp install"
+  ],
+  "superseded_by": null
+ },
+ "MortalSyndrome/vim-nvim-mastery": {
+  "ref": "cc0a30f90f14",
+  "blurb": "A Persian-language course teaching Vim and Neovim from beginner basics like modes and motions to advanced LSP and plugin workflows.",
+  "category": "Pre-made Configuration",
+  "keywords": [
+   "vim tutorial",
+   "neovim course",
+   "persian",
+   "farsi",
+   "learn vim",
+   "vim cheatsheet",
+   "neovim guide"
   ],
   "superseded_by": null
  },
@@ -20316,18 +20650,17 @@
   "superseded_by": null
  },
  "mrjosh/helm-ls": {
-  "ref": "v0.5.4",
-  "blurb": "Provides language server features for Helm charts, including completion, linting, and go-to-definition for template and values files in the editor.",
+  "ref": "v0.5.5",
+  "blurb": "Language server that provides completion, diagnostics, and linting for Helm charts and templates in your editor.",
   "category": "LSP",
   "keywords": [
    "helm",
-   "helm-ls",
-   "kubernetes",
    "lsp",
    "language server",
+   "kubernetes",
    "yaml",
-   "linting",
-   "chart templates"
+   "helm charts",
+   "autocompletion"
   ],
   "superseded_by": null
  },
@@ -21043,17 +21376,18 @@
   "superseded_by": null
  },
  "neg-serg/neg.nvim": {
-  "ref": "v4.50",
-  "blurb": "Provides a Neovim colorscheme with modular highlight groups, plugin integrations, presets, and configurable transparency and styles.",
+  "ref": "shots",
+  "blurb": "Provides a dark Neovim colorscheme with modular highlight groups, toggleable plugin integrations, and configurable transparency and style presets.",
   "category": "Colorscheme",
   "keywords": [
    "colorscheme",
    "theme",
    "color scheme",
-   "highlights",
+   "dark theme",
    "syntax highlighting",
-   "lua",
-   "mirodark"
+   "treesitter",
+   "lsp",
+   "highlight groups"
   ],
   "superseded_by": null
  },
@@ -21298,12 +21632,12 @@
   "superseded_by": null
  },
  "nhattVim/alpha-ascii.nvim": {
-  "ref": "0d9ee001495c",
-  "blurb": "Provides a collection of custom ASCII art headers for alpha-nvim dashboards, with commands to cycle through or randomly pick one.",
+  "ref": "1e2fdb45b842",
+  "blurb": "Provides a collection of custom ASCII art headers for the alpha-nvim dashboard, with commands to cycle through or randomize them.",
   "category": "Startup",
   "keywords": [
-   "alpha-nvim",
    "dashboard",
+   "alpha-nvim",
    "ascii art",
    "startup screen",
    "header",
@@ -21358,18 +21692,17 @@
   "superseded_by": null
  },
  "NicholasZolton/neojj": {
-  "ref": "v1.8.0",
-  "blurb": "Provides a Magit-style interactive UI for the Jujutsu (jj) version control system inside Neovim.",
+  "ref": "v1.10.1",
+  "blurb": "Provides a Magit-style interactive UI inside Neovim for viewing and operating on Jujutsu (jj) version control repositories.",
   "category": "Git",
   "keywords": [
    "jujutsu",
    "jj",
    "vcs",
-   "magit",
    "version control",
-   "git",
-   "status buffer",
-   "interface"
+   "magit",
+   "git interface",
+   "status buffer"
   ],
   "superseded_by": null
  },
@@ -21573,8 +21906,8 @@
   "superseded_by": null
  },
  "Nitestack/infrastructure": {
-  "ref": "3eafafe4c83b",
-  "blurb": "Personal infrastructure as code: Nix system configurations, a self-hosted homelab, and Cloudflare DNS managed with OpenTofu.",
+  "ref": "45cfab5de4a9",
+  "blurb": "A personal infrastructure-as-code repository containing NixOS and Home Manager configs, a homelab of containerized services, and Cloudflare DNS managed with OpenTofu.",
   "category": "Pre-made Configuration",
   "keywords": [
    "nix",
@@ -21583,7 +21916,8 @@
    "dotfiles",
    "homelab",
    "opentofu",
-   "infrastructure as code"
+   "infrastructure as code",
+   "wsl"
   ],
   "superseded_by": null
  },
@@ -22263,34 +22597,34 @@
   "superseded_by": null
  },
  "NvChad/ui": {
-  "ref": "8cbf0dc1883b",
-  "blurb": "Provides Neovim UI modules including statusline, tabline, terminal management, dashboard, LSP helpers, and Base46 theme support.",
+  "ref": "efb7edef6789",
+  "blurb": "Provides NvChad's UI modules including statusline, tabufline, terminal management, dashboard, signature help, and theming.",
   "category": "UI",
   "keywords": [
+   "nvchad",
    "ui",
    "statusline",
    "tabline",
-   "bufferline",
-   "theming",
+   "tabufline",
+   "terminal",
    "base46",
-   "dashboard",
-   "nvchad"
+   "themes"
   ],
   "superseded_by": null
  },
  "nvim-contrib/neotest-ginkgo": {
-  "ref": "v0.4.3",
-  "blurb": "Runs, debugs, and navigates Ginkgo v2 Go BDD tests from Neovim through the Neotest framework.",
+  "ref": "v0.4.4",
+  "blurb": "Runs, debugs, and navigates Ginkgo v2 Go BDD tests inside Neovim through the Neotest framework.",
   "category": "Test",
   "keywords": [
    "neotest",
    "ginkgo",
    "golang",
+   "go test",
    "bdd",
    "testing",
-   "go test",
-   "debugging",
-   "dap"
+   "dap",
+   "adapter"
   ],
   "superseded_by": null
  },
@@ -22933,18 +23267,17 @@
   "superseded_by": null
  },
  "nvim-mini/mini.statuscolumn": {
-  "ref": "97aef24ea8ac",
-  "blurb": "Provides a fast, customizable 'statuscolumn' for Neovim with sensible defaults, adding numbers, signs, and fold indicators with dimming in inactive windows.",
+  "ref": "f071575b6900",
+  "blurb": "Configures Neovim's statuscolumn with better defaults and lets you customize the number, sign, and fold columns' content with Lua functions.",
   "category": "UI",
   "keywords": [
    "statuscolumn",
    "status column",
+   "sign column",
    "line numbers",
-   "signcolumn",
    "fold column",
-   "signs",
-   "ui",
-   "mini.nvim"
+   "gutter",
+   "ui"
   ],
   "superseded_by": null
  },
@@ -23134,17 +23467,17 @@
   "superseded_by": null
  },
  "nvim-zh/awesome-nvim-conf": {
-  "ref": "c32a60f0c371",
-  "blurb": "A curated list of Neovim configurations shared by Chinese Neovim users, with links, descriptions, tags, and star counts.",
+  "ref": "b35234a5f5fa",
+  "blurb": "A curated list of Neovim configurations and dotfiles shared by Chinese Neovim users.",
   "category": "Pre-made Configuration",
   "keywords": [
    "neovim config",
-   "nvim configuration",
    "dotfiles",
+   "premade configuration",
+   "nvim setup",
+   "chinese neovim",
    "awesome list",
-   "pre-made config",
-   "lua config",
-   "chinese neovim"
+   "neovim distribution"
   ],
   "superseded_by": null
  },
@@ -23328,6 +23661,22 @@
   ],
   "superseded_by": null
  },
+ "nwiizo/codex.nvim": {
+  "ref": "v0.0.5",
+  "blurb": "Runs the OpenAI Codex CLI inside Neovim and sends files, selections, images, and review targets to it from the editor.",
+  "category": "AI",
+  "keywords": [
+   "codex",
+   "openai",
+   "ai",
+   "coding agent",
+   "llm",
+   "terminal",
+   "chat",
+   "code assistant"
+  ],
+  "superseded_by": null
+ },
  "nxuv/just.nvim": {
   "ref": "v1.0.0",
   "blurb": "Run and select tasks defined in a justfile from Neovim, showing output in the quickfix window.",
@@ -23404,8 +23753,8 @@
   "superseded_by": null
  },
  "obaland/vfiler.vim": {
-  "ref": "2.8.1",
-  "blurb": "A file manager plugin for Vim and Neovim that provides basic file operations and supports a two-window filer layout.",
+  "ref": "2.8.4",
+  "blurb": "A file explorer for Vim and Neovim that provides basic file operations and an optional two-window filer view.",
   "category": "File Explorer",
   "keywords": [
    "file explorer",
@@ -23413,8 +23762,7 @@
    "filer",
    "file tree",
    "directory browser",
-   "two-window filer",
-   "file operations"
+   "netrw alternative"
   ],
   "superseded_by": null
  },
@@ -24050,6 +24398,21 @@
   ],
   "superseded_by": null
  },
+ "pankrashin/vim-rex-navigator": {
+  "ref": "54c07b13b476",
+  "blurb": "Lets you focus, move, resize, and close Neovim windows and Rex terminal multiplexer panes with the same key bindings.",
+  "category": "Tmux",
+  "keywords": [
+   "rex",
+   "multiplexer",
+   "mux",
+   "tmux",
+   "window navigation",
+   "split navigation",
+   "pane"
+  ],
+  "superseded_by": null
+ },
  "pankvitek/bonbon.nvim": {
   "ref": "aacbb78cef39",
   "blurb": "A Neovim colorscheme with a colorful but soothing palette, supporting both dark and light backgrounds.",
@@ -24443,6 +24806,21 @@
    "completion",
    "reverse polish notation",
    "expression"
+  ],
+  "superseded_by": null
+ },
+ "PHNexus/Hyprland-configs": {
+  "ref": "v1.5.2",
+  "blurb": "A personal Arch Linux Hyprland dotfiles collection bundling Waybar, Kitty, Wofi, Fish, Neovim, and other desktop configuration files.",
+  "category": "Pre-made Configuration",
+  "keywords": [
+   "dotfiles",
+   "hyprland",
+   "arch linux",
+   "rice",
+   "waybar",
+   "swaync",
+   "configs"
   ],
   "superseded_by": null
  },
@@ -25035,17 +25413,18 @@
   "superseded_by": null
  },
  "prosk-sudo/codewars.nvim": {
-  "ref": "v0.3.4",
-  "blurb": "Browse, solve, test, and submit Codewars katas inside Neovim, with leaderboards, community solutions, and kata authoring.",
-  "category": "Game",
+  "ref": "v0.4.0",
+  "blurb": "Solve Codewars katas inside Neovim: browse and train katas, write and test solutions, submit them, and view community solutions and leaderboards.",
+  "category": "Competitive Programming",
   "keywords": [
    "codewars",
    "kata",
-   "code challenges",
-   "coding practice",
-   "leaderboard",
-   "kumite",
-   "exercises"
+   "coding challenges",
+   "code runner",
+   "practice",
+   "competitive programming",
+   "submit solution",
+   "neovim dashboard"
   ],
   "superseded_by": null
  },
@@ -25155,17 +25534,33 @@
   "superseded_by": null
  },
  "pwnwriter/infra": {
-  "ref": "320017f4d683",
-  "blurb": "A Nix flake configuration for managing macOS and NixOS machines, providing declarative system setup for development environments.",
+  "ref": "3113e21c1a57",
+  "blurb": "Nix flake that manages macOS and NixOS system configurations, dotfiles, and packages for a personal development setup.",
   "category": "Pre-made Configuration",
   "keywords": [
    "nix",
    "nixos",
-   "macos",
+   "nix-darwin",
    "dotfiles",
+   "macos",
    "configuration",
-   "flake",
-   "system management"
+   "flake"
+  ],
+  "superseded_by": null
+ },
+ "pyman666/agent-buffer.nvim": {
+  "ref": "c83aab3b2726",
+  "blurb": "Runs command-line AI coding agents like Claude, Codex, pi, and opencode as ordinary Neovim terminal buffers, with commands to send lines or visual selections from other buffers to the agent.",
+  "category": "AI",
+  "keywords": [
+   "ai agent",
+   "llm",
+   "claude",
+   "codex",
+   "terminal",
+   "coding agent",
+   "send selection",
+   "opencode"
   ],
   "superseded_by": null
  },
@@ -25430,16 +25825,16 @@
   "superseded_by": null
  },
  "rachartier/tiny-cmdline.nvim": {
-  "ref": "ac9c6557c66d",
-  "blurb": "Displays the Neovim command line in a centered floating window instead of the bottom row.",
-  "category": "Command Line",
+  "ref": "b6bb66ee4642",
+  "blurb": "Repositions Neovim's command line as a centered floating window using the native ui2 system.",
+  "category": "UI",
   "keywords": [
    "cmdline",
    "command line",
    "floating window",
-   "ui2",
-   "cmdheight",
-   "nvim-cmdline"
+   "ui",
+   "popup",
+   "cmdheight"
   ],
   "superseded_by": null
  },
@@ -25534,16 +25929,16 @@
   "superseded_by": null
  },
  "rafi/awesome-vim-colorschemes": {
-  "ref": "ae5e02298c8d",
-  "blurb": "Bundles a large collection of color schemes for Vim and Neovim into one repository so you can install them all at once.",
+  "ref": "5509b41a0202",
+  "blurb": "Bundles a large collection of Vim and Neovim color schemes into one package so users can install and switch between them easily.",
   "category": "Colorscheme",
   "keywords": [
    "colorscheme",
-   "color scheme",
-   "theme",
+   "color schemes",
    "themes",
-   "vim colors",
-   "collection",
+   "theme pack",
+   "colorscheme collection",
+   "vim colorschemes",
    "syntax highlighting"
   ],
   "superseded_by": null
@@ -25701,18 +26096,18 @@
   "superseded_by": null
  },
  "rauls-kjarners/omp.nvim": {
-  "ref": "v2.0.0",
-  "blurb": "Syncs the active file, cursor line, and visual selection from Neovim to an Oh My Pi terminal session so the AI agent knows what you are looking at.",
+  "ref": "v3.0.0",
+  "blurb": "Shares your active file, cursor line, and visual selection from Neovim to an Oh My Pi terminal agent session as hidden context.",
   "category": "AI",
   "keywords": [
    "ai",
    "agent",
-   "ai agent",
-   "context sharing",
-   "cursor tracking",
-   "terminal integration",
+   "omp",
    "oh my pi",
-   "omp"
+   "context",
+   "integration",
+   "terminal",
+   "cursor tracking"
   ],
   "superseded_by": null
  },
@@ -26007,18 +26402,18 @@
   "superseded_by": null
  },
  "Reddimus/lazyvcs.nvim": {
-  "ref": "v0.13.1",
-  "blurb": "Provides Git and Subversion workflows in Neovim, including live diff editing, a source-control sidebar, branch comparison, blame, and gutter signs.",
+  "ref": "v0.14.2",
+  "blurb": "Browse Git and Subversion changes in Neovim with live diff windows, an editable side-by-side comparison, source-control sidebar, hunk navigation, and inline blame.",
   "category": "Git",
   "keywords": [
    "git",
-   "subversion",
    "svn",
+   "subversion",
    "diff",
    "blame",
-   "vcs",
    "version control",
-   "gutter signs"
+   "sidebar",
+   "vcs"
   ],
   "superseded_by": null
  },
@@ -26463,9 +26858,9 @@
   "superseded_by": null
  },
  "rizukirr/droid-nvim": {
-  "ref": "v0.2.0",
-  "blurb": "Build, run, install, and debug Android apps from Neovim using Gradle, adb, emulators, and Android Studio tools.",
-  "category": "Language",
+  "ref": "v0.3.0",
+  "blurb": "Build, run, install and debug Android apps from Neovim using Gradle, adb, emulators and Kotlin/Groovy language servers.",
+  "category": "Programming Languages Support",
   "keywords": [
    "android",
    "kotlin",
@@ -26473,7 +26868,7 @@
    "adb",
    "emulator",
    "mobile development",
-   "app development"
+   "java"
   ],
   "superseded_by": null
  },
@@ -26836,18 +27231,18 @@
   "superseded_by": "ncm2/ncm2"
  },
  "rpapallas/illustrate.nvim": {
-  "ref": "270cd02a0558",
-  "blurb": "Creates, searches for, and opens SVG or Adobe Illustrator vector files in external editors while writing LaTeX, Markdown, or Typst documents.",
-  "category": "External Resource",
+  "ref": "3ce0530c3f00",
+  "blurb": "Create, search, and open SVG or Adobe Illustrator vector files in Inkscape, Illustrator, or Affinity Designer from Neovim, inserting figure snippets into LaTeX, Markdown, or Typst documents.",
+  "category": "Editing Support",
   "keywords": [
-   "svg",
    "vector graphics",
+   "svg",
    "inkscape",
-   "illustrator",
-   "latex",
-   "markdown",
-   "typst",
-   "figures"
+   "latex figures",
+   "markdown images",
+   "typst figures",
+   "illustration",
+   "telescope picker"
   ],
   "superseded_by": null
  },
@@ -27346,6 +27741,37 @@
   ],
   "superseded_by": null
  },
+ "sahltedx/timed-highlight.nvim": {
+  "ref": "b0ddbee97641",
+  "blurb": "Automatically removes search highlighting after a configurable time period following a search.",
+  "category": "Search",
+  "keywords": [
+   "search",
+   "highlight",
+   "hlsearch",
+   "timeout",
+   "temporary highlight",
+   "search highlighting",
+   "autocmd"
+  ],
+  "superseded_by": null
+ },
+ "sakakibara/organ.nvim": {
+  "ref": "10982017fb78",
+  "blurb": "Brings Emacs org-mode and org-roam to Neovim with agenda, capture, roam notes, and a SQLite-backed index.",
+  "category": "Note Taking",
+  "keywords": [
+   "orgmode",
+   "org-mode",
+   "org-roam",
+   "note taking",
+   "zettelkasten",
+   "agenda",
+   "todo",
+   "tree-sitter"
+  ],
+  "superseded_by": null
+ },
  "sakuraiyuta/hyuga": {
   "ref": "1.0.0",
   "blurb": "Language server for the Hy Lisp dialect that provides completion, go-to-definition, and hover information for Hy source files in Neovim.",
@@ -27514,16 +27940,17 @@
   "superseded_by": null
  },
  "sand4rt/zen.nvim": {
-  "ref": "79580b921883",
-  "blurb": "Centers the main buffer at a set width and arranges side buffers around it in top, bottom, left, and right positions, with support for tabs and splits.",
-  "category": "UI",
+  "ref": "39c4ce6f8317",
+  "blurb": "Centers the main editing buffer in the window and pins side buffers like file trees to the edges, for a focus mode with less neck strain.",
+  "category": "Editing Support",
   "keywords": [
    "zen mode",
+   "zenmode",
    "distraction free",
-   "center buffer",
+   "centering",
+   "focus",
    "window layout",
-   "focus mode",
-   "split management",
+   "split",
    "writing"
   ],
   "superseded_by": null
@@ -27898,16 +28325,17 @@
   "superseded_by": null
  },
  "semi710/nvix": {
-  "ref": "3511f05efdf7",
-  "blurb": "A modular Neovim configuration built on Nixvim and flakes, offered in bare, core, and full variants you can extend or cherry-pick plugins from.",
+  "ref": "796168c2877f",
+  "blurb": "A modular Neovim configuration built with Nixvim and Nix flakes, offering bare, core, and full variants you can use directly or extend.",
   "category": "Pre-made Configuration",
   "keywords": [
-   "neovim config",
    "nixvim",
-   "nix flake",
-   "nvim distribution",
-   "dotfiles",
-   "neovim setup"
+   "nix",
+   "neovim configuration",
+   "flake",
+   "premade config",
+   "nvim distro",
+   "lua"
   ],
   "superseded_by": null
  },
@@ -28003,18 +28431,18 @@
   "superseded_by": null
  },
  "shabaraba/vibing.nvim": {
-  "ref": "v6.1.0",
-  "blurb": "Runs AI coding agents like Claude and Codex inside a Neovim buffer, letting them read and edit buffers, run Ex commands, and query the live LSP through MCP.",
+  "ref": "v6.2.0",
+  "blurb": "Runs an AI coding chat inside a Neovim buffer, letting Claude, Codex, Copilot, Grok or Pi backends read and edit buffers, run Ex commands and query LSP through MCP.",
   "category": "AI",
   "keywords": [
-   "ai",
-   "chat",
+   "ai chat",
+   "ai assistant",
    "claude",
    "codex",
    "llm",
-   "assistant",
    "mcp",
-   "agent"
+   "agent",
+   "code assistant"
   ],
   "superseded_by": null
  },
@@ -28112,18 +28540,18 @@
   "superseded_by": null
  },
  "sheng-tse/jupynvim": {
-  "ref": "v0.4.6",
-  "blurb": "Edit and run Jupyter .ipynb notebooks in Neovim with real kernels, inline images, and LSP support, including over SSH to remote machines.",
+  "ref": "v0.5.0-beta.2",
+  "blurb": "Opens and edits .ipynb Jupyter notebooks in Neovim with real kernels, inline images, and LSP, including over SSH to remote machines and clusters.",
   "category": "Note Taking",
   "keywords": [
    "jupyter",
    "notebook",
    "ipynb",
-   "remote",
-   "ssh",
-   "kernel",
+   "jupyter kernels",
+   "remote ssh",
    "hpc",
-   "inline images"
+   "inline images",
+   "data science"
   ],
   "superseded_by": null
  },
@@ -28831,6 +29259,21 @@
   ],
   "superseded_by": null
  },
+ "smart-splits-nvim/backend-kitty": {
+  "ref": "163ad6d0ad92",
+  "blurb": "Enables directional split navigation and resizing between Neovim windows and Kitty terminal panes over Kitty's remote-control socket.",
+  "category": "Terminal Integration",
+  "keywords": [
+   "kitty",
+   "terminal",
+   "split navigation",
+   "window resize",
+   "multiplexer",
+   "smart-splits",
+   "pane navigation"
+  ],
+  "superseded_by": null
+ },
  "smart-splits-nvim/smart-splits.nvim": {
   "ref": "v3.0.0",
   "blurb": "Navigates and resizes Neovim windows and terminal multiplexer panes directionally using up, down, left, and right.",
@@ -28965,6 +29408,22 @@
   ],
   "superseded_by": null
  },
+ "smnatale/remark.nvim": {
+  "ref": "v1.3.0",
+  "blurb": "Leave comments on code lines, ranges, or whole files and export them all as one document to paste into an AI assistant or post as a GitHub review.",
+  "category": "GitHub",
+  "keywords": [
+   "code review",
+   "comments",
+   "review comments",
+   "github review",
+   "pull request",
+   "ai assistant",
+   "annotations",
+   "diff review"
+  ],
+  "superseded_by": null
+ },
  "smolck/nvim-todoist.lua": {
   "ref": "ca7589025533",
   "blurb": "View, complete, delete, and create Todoist tasks from a floating window inside Neovim.",
@@ -28995,17 +29454,17 @@
   "superseded_by": null
  },
  "Snikimonkd/telescope-git-conflicts.nvim": {
-  "ref": "1ac7040f601d",
-  "blurb": "Lists git merge conflicts in a Telescope picker so you can jump between conflicted files and resolve them.",
+  "ref": "a3301df698bc",
+  "blurb": "Pick unresolved git merge conflicts from a Telescope picker and jump to each conflicted file.",
   "category": "Git",
   "keywords": [
-   "telescope",
    "git",
    "conflicts",
-   "merge",
+   "merge conflicts",
+   "telescope",
    "picker",
    "fuzzy finder",
-   "neovim"
+   "resolve conflicts"
   ],
   "superseded_by": null
  },
@@ -29084,16 +29543,18 @@
   "superseded_by": null
  },
  "Softmotions/acdb": {
-  "ref": "edaa90ccde30",
-  "blurb": "Generates a compile_commands.json for Arduino sketches so clangd can provide C/C++ code completion in Neovim.",
+  "ref": "f85c9dce82a1",
+  "blurb": "Generates a compile_commands.json for Arduino sketches so clangd and CoC can provide C/C++ code completion in Neovim.",
   "category": "LSP",
   "keywords": [
    "arduino",
    "clangd",
    "compile_commands.json",
-   "lsp",
+   "language server",
+   "coc",
+   "c++",
    "autocompletion",
-   "cpp"
+   "embedded"
   ],
   "superseded_by": null
  },
@@ -29465,17 +29926,16 @@
   "superseded_by": null
  },
  "stevearc/three.nvim": {
-  "ref": "9428744cb1bd",
-  "blurb": "Provides a bufferline, window resize toggling, and project management for navigating buffers, tabs, and windows in Neovim.",
+  "ref": "34c847a0960c",
+  "blurb": "Manages buffers, windows, and tabs with a customizable bufferline, pinning, and project switching.",
   "category": "Buffers",
   "keywords": [
    "bufferline",
-   "buffer",
-   "tabline",
+   "buffers",
    "tabs",
    "windows",
-   "buffer navigation",
-   "projects"
+   "tabline",
+   "project switcher"
   ],
   "superseded_by": null
  },
@@ -29749,12 +30209,12 @@
   "superseded_by": null
  },
  "Sunrisepeak/mcpp-language-server": {
-  "ref": "v0.0.19",
-  "blurb": "Language server for C++20/23 modules that normalizes build systems across GCC, Clang, MSVC and MinGW and adds module navigation and import completion on top of clangd.",
+  "ref": "clion-v0.25.1",
+  "blurb": "Provides a C++20/23 modules language server with module name navigation, import completion, and module graph support across GCC, Clang, MSVC, and MinGW.",
   "category": "LSP",
   "keywords": [
-   "c++",
    "cpp",
+   "c++",
    "modules",
    "language server",
    "lsp",
@@ -29852,6 +30312,21 @@
   ],
   "superseded_by": null
  },
+ "swaits/colorsaver.nvim": {
+  "ref": "3c4f0f6dcfdb",
+  "blurb": "Saves your chosen colorscheme and reloads it on startup, while syncing colorscheme changes across all running Neovim instances.",
+  "category": "Colorscheme Switchers",
+  "keywords": [
+   "colorscheme",
+   "colorscheme switcher",
+   "theme",
+   "persist colorscheme",
+   "sync colorscheme",
+   "last used colorscheme",
+   "colorsaver"
+  ],
+  "superseded_by": null
+ },
  "swaits/lazyjj.nvim": {
   "ref": "b8737e54af3f",
   "blurb": "Opens the lazyjj Jujutsu (jj) terminal UI in a floating window, with a configurable keymap, a :LazyJJ command, and returning focus on close.",
@@ -29927,17 +30402,18 @@
   "superseded_by": null
  },
  "syaiful6/ocaml.nvim": {
-  "ref": "2cfa289d3549",
-  "blurb": "Sets up OCaml language server support, syntax highlighting, formatting, and filetype detection for OCaml, Reason, and OCaml tooling files.",
-  "category": "Programming Languages Support",
+  "ref": "9f6aed839249",
+  "blurb": "Configures ocamllsp and detects dune, esy, or opam sandboxes so OCaml projects get working LSP features and filetype support in Neovim.",
+  "category": "Language",
   "keywords": [
    "ocaml",
-   "reason",
-   "language server",
    "lsp",
-   "treesitter",
-   "formatter",
-   "filetype"
+   "language server",
+   "sandbox",
+   "dune",
+   "opam",
+   "esy",
+   "neovim"
   ],
   "superseded_by": null
  },
@@ -29989,19 +30465,20 @@
   "superseded_by": null
  },
  "szymonwilczek/arete.nvim": {
-  "ref": "e17ecc821311",
-  "blurb": "Provides a collection of Protesilaos GNU Emacs themes ported to Neovim as colorschemes.",
+  "ref": "326b026234a3",
+  "blurb": "A collection of Protesilaos GNU Emacs themes (modus, ef, tempus, doric) ported for use as Neovim colorschemes.",
   "category": "Colorscheme",
   "keywords": [
    "colorscheme",
    "theme",
+   "emacs",
    "modus",
    "ef-themes",
-   "emacs themes",
-   "dark theme",
-   "light theme"
+   "tempus",
+   "protesilaos",
+   "port"
   ],
-  "superseded_by": null
+  "superseded_by": "szymonwilczek/au-themes"
  },
  "szymonwilczek/vim-be-better": {
   "ref": "60e0214598d9",
@@ -30332,6 +30809,21 @@
    "nvim setup",
    "lua config",
    "starter config"
+  ],
+  "superseded_by": null
+ },
+ "tarandos/south.nvim": {
+  "ref": "605c7efede69",
+  "blurb": "A bright, summery colorscheme ported from the Emacs south theme, with options for transparency, darker floats, and italic or bold styles.",
+  "category": "Colorscheme",
+  "keywords": [
+   "colorscheme",
+   "theme",
+   "emacs",
+   "light theme",
+   "color scheme",
+   "south",
+   "port"
   ],
   "superseded_by": null
  },
@@ -30979,6 +31471,22 @@
   ],
   "superseded_by": null
  },
+ "torbet/Dot-It-Up": {
+  "ref": "79604a666ddd",
+  "blurb": "A collection of Vim, Neovim, tmux, and shell dotfile snippets, settings, remaps, and plugin recommendations for configuring a Unix setup.",
+  "category": "Pre-made Configuration",
+  "keywords": [
+   "dotfiles",
+   "vimrc",
+   "configuration",
+   "tmux",
+   "zsh",
+   "vim config",
+   "neovim config",
+   "keybindings"
+  ],
+  "superseded_by": null
+ },
  "Torbet/Dot-It-Up": {
   "ref": "79604a666ddd",
   "blurb": "A collection of dotfiles, scripts, and configuration snippets for Vim, Neovim, tmux, and shells to set up a personalized Unix environment.",
@@ -31011,16 +31519,15 @@
   "superseded_by": null
  },
  "tree-sitter-grammars/tree-sitter-tcl": {
-  "ref": "850a72ab6436",
-  "blurb": "Provides a TCL grammar for tree-sitter so Neovim can parse and highlight TCL code.",
-  "category": "Syntax",
+  "ref": "90e87ed495a0",
+  "blurb": "A Tree-sitter grammar for Tcl that provides parsing and syntax highlighting support for Tcl files.",
+  "category": "Tree-sitter Based",
   "keywords": [
-   "tcl",
    "tree-sitter",
+   "tcl",
    "parser",
    "grammar",
-   "syntax highlighting",
-   "nvim-treesitter"
+   "syntax highlighting"
   ],
   "superseded_by": null
  },
@@ -31336,17 +31843,17 @@
   "superseded_by": null
  },
  "UltiRequiem/coc-cl": {
-  "ref": "v1.0.4",
-  "blurb": "Adds Common Lisp language support to coc.nvim via cl-lsp, providing completions, diagnostics, go-to-definition, hover, and snippets.",
-  "category": "Language",
+  "ref": "v1.0.8",
+  "blurb": "Adds Common Lisp language server support to coc.nvim, providing completions, diagnostics, go-to-definition, hover, and snippets via cl-lsp.",
+  "category": "LSP",
   "keywords": [
    "common lisp",
    "lisp",
    "coc.nvim",
-   "lsp",
-   "completion",
+   "language server",
+   "cl-lsp",
    "autocompletion",
-   "snippets"
+   "diagnostics"
   ],
   "superseded_by": null
  },
@@ -31380,18 +31887,18 @@
   "superseded_by": "uncomfyhalomacro/erudite.nvim"
  },
  "undont/differ.nvim": {
-  "ref": "v0.2.25",
-  "blurb": "Views git diffs, file history, merge conflicts, and GitHub pull requests in one Neovim interface with staging and review support.",
+  "ref": "v0.2.44",
+  "blurb": "View and interact with git diffs in Neovim, including local diffs, file history, staging, merge conflict resolution, and GitHub PR review.",
   "category": "Git",
   "keywords": [
    "diff",
-   "git diff",
-   "diffview",
+   "git",
+   "merge conflict",
+   "merge tool",
    "pull request",
    "code review",
-   "merge conflict",
    "staging",
-   "mergetool"
+   "github pr"
   ],
   "superseded_by": null
  },
@@ -32153,33 +32660,34 @@
   "superseded_by": null
  },
  "vuki656/review.nvim": {
-  "ref": "6d7d8dde6956",
-  "blurb": "Browse git diffs in a dedicated tab, attach typed comments to specific lines, and export them as markdown to an AI agent or clipboard.",
+  "ref": "d6ae9b0dc515",
+  "blurb": "Browses git diffs in a dedicated tab, lets you attach comments to specific diff lines, and exports those comments as markdown to your AI agent.",
   "category": "Git",
   "keywords": [
-   "git diff",
+   "git",
+   "diff",
    "code review",
-   "diff viewer",
    "comments",
-   "export markdown",
-   "ai agent",
-   "tmux"
+   "ai",
+   "review",
+   "markdown export",
+   "ai agent"
   ],
   "superseded_by": null
  },
  "vvilhelmsen/ghostnotes.nvim": {
-  "ref": "507769ab7bf8",
-  "blurb": "Adds persistent virtual notes and comments to any line in a file, with markdown support and pickers to find, edit, or grep notes globally or per project.",
+  "ref": "f2791c31db10",
+  "blurb": "Attach persistent Markdown notes to file paths and line numbers, shown as virtual text, without modifying the source files.",
   "category": "Note Taking",
   "keywords": [
    "notes",
    "annotations",
-   "comments",
    "virtual text",
+   "comments",
    "markdown",
-   "todo",
-   "bookmarks",
-   "code annotation"
+   "code notes",
+   "scratch notes",
+   "inline comments"
   ],
   "superseded_by": null
  },
@@ -32222,6 +32730,20 @@
    "expression",
    "arithmetic",
    "compute"
+  ],
+  "superseded_by": null
+ },
+ "wadackel/nvim-syntax-info": {
+  "ref": "6a18e2583c8e",
+  "blurb": "Displays the highlight group name at the cursor position as virtual text, helping you inspect and customize your colorscheme.",
+  "category": "Color",
+  "keywords": [
+   "syntax",
+   "highlight groups",
+   "virtual text",
+   "colorscheme",
+   "colorscheme creation",
+   "syntax highlighting"
   ],
   "superseded_by": null
  },
@@ -32287,17 +32809,17 @@
   "superseded_by": null
  },
  "wallpants/github-preview.nvim": {
-  "ref": "v1.21.0",
-  "blurb": "Opens a browser live preview of GitHub Flavored Markdown files and local git repositories, updating as you edit and scroll in Neovim.",
-  "category": "Live Preview",
+  "ref": "v1.21.1",
+  "blurb": "Renders GitHub Flavored Markdown and local git repositories in a live browser preview with synced scrolling and cursorline highlighting.",
+  "category": "Markdown and LaTeX",
   "keywords": [
    "markdown",
    "preview",
-   "gfm",
-   "github markdown",
    "live preview",
-   "browser preview",
-   "readme"
+   "gfm",
+   "github",
+   "browser",
+   "render"
   ],
   "superseded_by": null
  },
@@ -32346,6 +32868,22 @@
    "commit",
    "browse",
    "url"
+  ],
+  "superseded_by": null
+ },
+ "wassimk/ruby-lsp.nvim": {
+  "ref": "v0.5.1",
+  "blurb": "Makes Ruby LSP code lenses work in Neovim, running and debugging tests through neotest or nvim-dap, and starts the Ruby LSP server automatically.",
+  "category": "LSP",
+  "keywords": [
+   "ruby",
+   "ruby lsp",
+   "code lens",
+   "neotest",
+   "nvim-dap",
+   "debugging",
+   "test runner",
+   "ruby lsp server"
   ],
   "superseded_by": null
  },
@@ -33327,17 +33865,17 @@
   "superseded_by": null
  },
  "wurli/jet.ark": {
-  "ref": "dbf7f11a50aa",
-  "blurb": "Runs an R console inside Neovim using the Ark Jupyter kernel, with expression detection, session-aware LSP completions, plots, help and variables panes.",
-  "category": "Programming Languages Support",
+  "ref": "0f9c5bc7b239",
+  "blurb": "Runs an R console inside Neovim via the Ark Jupyter kernel, sending code to the session and adding a session-aware LSP, plots, help and variables panes.",
+  "category": "Language",
   "keywords": [
-   "ark",
-   "jupyter kernel",
-   "console",
+   "rstats",
+   "jupyter",
    "repl",
+   "console",
    "lsp",
    "data science",
-   "statistics"
+   "jet"
   ],
   "superseded_by": null
  },
@@ -33436,17 +33974,17 @@
   "superseded_by": null
  },
  "xeind/nightingale.nvim": {
-  "ref": "0da6ebfaa68d",
-  "blurb": "Neovim colorscheme ported from the Nightingale VS Code theme, with warm tones and TreeSitter and LSP highlighting support.",
+  "ref": "c33cf05ef46f",
+  "blurb": "A warm-toned Neovim colorscheme ported from the Nightingale VS Code theme, with TreeSitter and LSP semantic highlighting plus many plugin integrations.",
   "category": "Colorscheme",
   "keywords": [
    "colorscheme",
    "theme",
-   "color scheme",
    "nightingale",
+   "warm",
+   "treesitter",
    "syntax highlighting",
-   "warm tones",
-   "vscode port"
+   "lualine"
   ],
   "superseded_by": null
  },
@@ -33544,18 +34082,18 @@
   "superseded_by": null
  },
  "xheisenbugx/org.nvim": {
-  "ref": "v3.2.1",
-  "blurb": "Brings Emacs Org mode to Neovim: outlines, TODO lists, agenda, capture, clocking, tables, Babel and export in plain text.",
+  "ref": "v3.2.4",
+  "blurb": "Brings Emacs Org mode to Neovim: outlines, TODO lists, agenda, capture, clocking, tables, Babel and export in plain-text files.",
   "category": "Note Taking",
   "keywords": [
-   "org mode",
    "orgmode",
+   "org mode",
    "outliner",
    "todo",
    "agenda",
    "gtd",
-   "note taking",
-   "plain text"
+   "notes",
+   "task management"
   ],
   "superseded_by": null
  },
@@ -33850,8 +34388,8 @@
   "superseded_by": null
  },
  "Yahddyyp/mauve.nvim": {
-  "ref": "09d9b6c6dea2",
-  "blurb": "A dark, colorful Neovim colorscheme based on the Catppuccin Mocha palette, themed around mauve tones.",
+  "ref": "bc01293cc101",
+  "blurb": "A dark, colorful Neovim colorscheme built on the Catppuccin Mocha palette with mauve accents and support for common plugins.",
   "category": "Colorscheme",
   "keywords": [
    "colorscheme",
@@ -33987,15 +34525,16 @@
   "superseded_by": null
  },
  "yehuohan/popc": {
-  "ref": "1776970766f8",
-  "blurb": "Manages buffers, bookmarks, and workspaces in layers, showing them in a pop-out floating panel and tabline for quick switching.",
+  "ref": "918ed496084d",
+  "blurb": "Displays a floating panel for managing buffers, bookmarks, and workspaces, with custom keybindings handled inside the panel.",
   "category": "Buffers",
   "keywords": [
    "buffer manager",
    "bookmarks",
    "workspace",
-   "tabline",
    "floating panel",
+   "tabline",
+   "usermode",
    "buffer switcher",
    "tabpage"
   ],
@@ -34092,17 +34631,18 @@
   "superseded_by": null
  },
  "yorumicolors/yorumi.nvim": {
-  "ref": "e5b93e2c0adb",
-  "blurb": "A dark, low-contrast Neovim colorscheme with high-contrast text, applied with the :colorscheme command.",
+  "ref": "215c343d965c",
+  "blurb": "Provides a dark, low-contrast Neovim colorscheme with tree-sitter and LSP highlight support and a lualine theme.",
   "category": "Colorscheme",
   "keywords": [
    "colorscheme",
    "theme",
-   "color scheme",
-   "dark theme",
-   "neovim theme",
+   "dark",
+   "kanagawa",
+   "tree-sitter",
+   "lsp",
    "lualine",
-   "tree-sitter"
+   "neovim colors"
   ],
   "superseded_by": null
  },
